@@ -1,0 +1,58 @@
+.village-relationships {
+  background: var(--white);
+  border: 1px solid var(--line);
+  margin-block: .8rem;
+}
+.village-relationships > summary {
+  cursor: pointer;
+  background: var(--sage);
+  color: var(--green);
+  font-weight: 650;
+  padding: .8rem 1rem;
+}
+.village-relationships > summary small { margin-inline-start: .7rem; font: inherit; font-size: .85em; }
+.village-body { padding: 1rem; min-width: 0; }
+.village-pickers { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: .6rem 1rem; }
+.village-pickers label { min-width: 0; color: var(--green); font-weight: 600; }
+.village-pickers select {
+  display: block; width: 100%; min-height: 44px; margin-top: .2rem; padding: .4rem;
+  font: inherit; font-weight: 400; color: var(--ink); background: var(--white); border: 1px solid #bbc7b9;
+}
+.village-incident { margin-top: 1rem; overflow-wrap: anywhere; }
+.village-incident time { color: var(--rust); font-size: .875rem; }
+.village-incident h3 { margin: 0; font: 600 1.25rem/1.55 var(--serif); }
+.village-incident h3 button {
+  display: inline; padding: 0; border: 0; background: transparent; text-align: start; font: inherit;
+  color: var(--green); text-decoration: underline; text-underline-offset: .14em;
+}
+.village-incident p { margin: .4rem 0; }
+.village-location, .village-scope { color: var(--muted); }
+.village-review { margin-block: .6rem; }
+.village-review summary, .village-role summary { cursor: pointer; color: var(--green); }
+.village-relationships summary { display: flex; align-items: baseline; justify-content: space-between; gap: .65rem; }
+.village-relationships summary::-webkit-details-marker { display: none; }
+.village-action { flex: none; color: var(--green); font-size: .8rem; font-weight: 500; text-decoration: underline; text-underline-offset: .15em; }
+.village-collapse, details[open] > summary > .village-action .village-expand { display: none; }
+details[open] > summary > .village-action .village-collapse { display: inline; }
+.village-branches {
+  display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr));
+  gap: .4rem .7rem; align-items: start; padding-inline-start: .85rem;
+  margin-top: .85rem; border-inline-start: 2px solid #bac8bb;
+}
+.village-role { position: relative; min-width: 0; background: var(--paper); border: 1px solid var(--line); }
+.village-role summary { padding: .6rem .75rem; font-weight: 600; min-height: 44px; }
+.village-role small { font-weight: 400; }
+.village-role[open] { grid-column: 1/-1; }
+.village-entries { list-style: none; padding: 0 .75rem; margin: 0; }
+.village-entries > li { border-top: 1px solid var(--line); padding-block: .65rem; }
+.village-entries > li > small { display: block; }
+.village-entries > li > strong { color: var(--green); }
+.village-entries a, .village-entries .text-button { color: var(--green); text-underline-offset: .15em; }
+.village-entries .text-button { font: inherit; text-align: start; text-decoration: underline; }
+.village-citations { margin-top: .3rem; font-size: .875rem; }
+.village-citations > span { color: var(--muted); }
+.village-citations ul { padding-inline-start: 1.15rem; margin: 0; }
+@media (max-width: 600px) {
+  .village-body { padding: .75rem; }
+  .village-pickers { grid-template-columns: minmax(0,1fr); }
+}

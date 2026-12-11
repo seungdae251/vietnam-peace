@@ -1,0 +1,2116 @@
+{
+  "meta": {
+    "checkedAt": "2026-10-16",
+    "basemapSource": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson",
+    "basemapLicense": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "basemapSHA256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+    "coordinateLicense": "https://www.geonames.org/about.html",
+    "usReviewedAt": "2026-10-20",
+    "massacreReviewedAt": "2026-11-19",
+    "tileProvider": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "tilePolicy": "https://operations.osmfoundation.org/policies/tiles/"
+  },
+  "places": [
+    {
+      "id": "benhai",
+      "lat": 17.01017,
+      "lng": 107.10823,
+      "country": "VN",
+      "precision": "region",
+      "sourceUrl": "https://mapcarta.com/15521728",
+      "label": {
+        "ko": "벤하이강 일대",
+        "vi": "Khu vực sông Bến Hải",
+        "en": "Bến Hải River area"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-16"
+    },
+    {
+      "id": "tonkin",
+      "lat": 20.0,
+      "lng": 108.0,
+      "country": "VN",
+      "precision": "region",
+      "sourceUrl": "https://www.geonames.org/advanced-search.html?q=tonkin",
+      "label": {
+        "ko": "통킹만 일대",
+        "vi": "Khu vực Vịnh Bắc Bộ",
+        "en": "Gulf of Tonkin area"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-16"
+    },
+    {
+      "id": "danang",
+      "lat": 16.06778,
+      "lng": 108.22083,
+      "country": "VN",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/1583992/da-nang.html",
+      "label": {
+        "ko": "다낭 대표 위치",
+        "vi": "Vị trí đại diện Đà Nẵng",
+        "en": "Đà Nẵng representative location"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-16"
+    },
+    {
+      "id": "dienban",
+      "lat": 15.8992,
+      "lng": 108.2247,
+      "country": "VN",
+      "precision": "region",
+      "sourceUrl": "https://mapcarta.com/16156722",
+      "label": {
+        "ko": "디엔반 일대 대표 위치",
+        "vi": "Vị trí đại diện khu vực Điện Bàn",
+        "en": "Điện Bàn area representative location"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-16",
+      "sourceReviewScope": "indexed-entry"
+    },
+    {
+      "id": "quangngai",
+      "lat": 15.12047,
+      "lng": 108.79232,
+      "country": "VN",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/1568770/quang-ngai.html",
+      "label": {
+        "ko": "꽝응아이시 대표 위치",
+        "vi": "Vị trí đại diện thành phố Quảng Ngãi",
+        "en": "Quảng Ngãi city representative location"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-16"
+    },
+    {
+      "id": "paris",
+      "lat": 48.85341,
+      "lng": 2.3488,
+      "country": "FR",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/2988507/paris.html",
+      "label": {
+        "ko": "파리 대표 위치",
+        "vi": "Vị trí đại diện Paris",
+        "en": "Paris representative location"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-16"
+    },
+    {
+      "id": "hcm",
+      "lat": 10.82302,
+      "lng": 106.62965,
+      "country": "VN",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/1566083/ho-chi-minh-city.html",
+      "label": {
+        "ko": "호찌민시 대표 위치",
+        "vi": "Vị trí đại diện Thành phố Hồ Chí Minh",
+        "en": "Ho Chi Minh City representative location"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-16"
+    },
+    {
+      "id": "seoul",
+      "lat": 37.566,
+      "lng": 126.9784,
+      "country": "KR",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/1835848/seoul.html",
+      "label": {
+        "ko": "서울 대표 위치",
+        "vi": "Vị trí đại diện Seoul",
+        "en": "Seoul representative location"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-16"
+    },
+    {
+      "id": "washington",
+      "lat": 38.89511,
+      "lng": -77.03637,
+      "country": "US",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/4140963/washington.html",
+      "label": {
+        "ko": "워싱턴 D.C. 대표 위치",
+        "en": "Washington, D.C. representative location",
+        "vi": "Vị trí đại diện Washington, D.C."
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-20"
+    },
+    {
+      "id": "berkeley",
+      "lat": 37.87159,
+      "lng": -122.27275,
+      "country": "US",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/5327684/berkeley.html",
+      "label": {
+        "ko": "버클리 대표 위치",
+        "en": "Berkeley representative location",
+        "vi": "Vị trí đại diện Berkeley"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-20"
+    },
+    {
+      "id": "new-york",
+      "lat": 40.71427,
+      "lng": -74.00597,
+      "country": "US",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/5128581/new-york-city.html",
+      "label": {
+        "ko": "뉴욕 대표 위치",
+        "en": "New York City representative location",
+        "vi": "Vị trí đại diện New York"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-20"
+    },
+    {
+      "id": "arlington",
+      "lat": 38.88101,
+      "lng": -77.10428,
+      "country": "US",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/4744709/arlington.html",
+      "label": {
+        "ko": "알링턴 대표 위치",
+        "en": "Arlington representative location",
+        "vi": "Vị trí đại diện Arlington"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-20"
+    },
+    {
+      "id": "kent",
+      "lat": 41.15367,
+      "lng": -81.35789,
+      "country": "US",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/5159537/kent.html",
+      "label": {
+        "ko": "오하이오주 켄트 대표 위치",
+        "en": "Kent, Ohio representative location",
+        "vi": "Vị trí đại diện Kent, Ohio"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-20"
+    },
+    {
+      "id": "ann-arbor",
+      "lat": 42.27756,
+      "lng": -83.74088,
+      "country": "US",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/4984247/ann-arbor.html",
+      "label": {
+        "ko": "앤아버 대표 위치",
+        "en": "Ann Arbor representative location",
+        "vi": "Vị trí đại diện Ann Arbor"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-20"
+    },
+    {
+      "id": "jackson",
+      "lat": 32.29876,
+      "lng": -90.18481,
+      "country": "US",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/4431410/jackson.html",
+      "label": {
+        "ko": "미시시피주 잭슨 대표 위치",
+        "en": "Jackson, Mississippi representative location",
+        "vi": "Vị trí đại diện Jackson, Mississippi"
+      },
+      "approximate": true,
+      "checkedAt": "2026-10-20"
+    },
+    {
+      "id": "tinh-thien",
+      "lat": 15.18534,
+      "lng": 108.84537,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://www.geonames.org/8673294/xa-tinh-thien.html",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-11-19",
+      "label": {
+        "ko": "띤티엔 (카인럼 일대)",
+        "en": "Tịnh Thiện (Khánh Lâm area)",
+        "vi": "Tịnh Thiện (khu vực Khánh Lâm)"
+      }
+    },
+    {
+      "id": "binh-hoa",
+      "lat": 15.29551,
+      "lng": 108.8368,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://www.geonames.org/8673378/xa-binh-hoa.html",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-11-19",
+      "label": {
+        "ko": "빈호아 (꽝응아이)",
+        "en": "Bình Hòa (Quảng Ngãi)",
+        "vi": "Bình Hòa (Quảng Ngãi)"
+      }
+    },
+    {
+      "id": "tinh-son",
+      "lat": 15.16178,
+      "lng": 108.7076,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://www.geonames.org/8673312/xa-tinh-son.html",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-11-19",
+      "label": {
+        "ko": "띤선 (프억빈·지엔니엔 일대)",
+        "en": "Tịnh Sơn (Phước Bình / Diên Niên area)",
+        "vi": "Tịnh Sơn (khu vực Phước Bình / Diên Niên)"
+      }
+    },
+    {
+      "id": "tay-vinh",
+      "lat": 13.9276,
+      "lng": 109.02,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://mapcarta.com/29762546",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-11-19",
+      "label": {
+        "ko": "떠이빈 (빈안·고자이 일대)",
+        "en": "Tây Vinh (Bình An / Gò Dài area)",
+        "vi": "Tây Vinh (khu vực Bình An / Gò Dài)"
+      }
+    },
+    {
+      "id": "thanh-phong",
+      "lat": 9.83797,
+      "lng": 106.62182,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://www.geonames.org/9531854/xa-thanh-phong.html",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-11-19",
+      "label": {
+        "ko": "타인퐁 (벤째)",
+        "en": "Thạnh Phong (Bến Tre)",
+        "vi": "Thạnh Phong (Bến Tre)"
+      }
+    },
+    {
+      "id": "que-son",
+      "lat": 15.7123,
+      "lng": 108.2616,
+      "country": "VN",
+      "precision": "district",
+      "sourceUrl": "https://mapcarta.com/16156718",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-11-19",
+      "label": {
+        "ko": "꾸에선 (선탕의 넓은 지역)",
+        "en": "Quế Sơn (broader Sơn Thắng region)",
+        "vi": "Quế Sơn (vùng rộng của Sơn Thắng)"
+      }
+    },
+    {
+      "id": "hoa-hiep-nam-phu-yen",
+      "lat": 12.9653,
+      "lng": 109.3986,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://mapcarta.com/29784348",
+      "sourceReviewScope": "web-text",
+      "approximate": true,
+      "checkedAt": "2026-11-19",
+      "label": {
+        "ko": "호아히엡남 (푸옌 붕따우·토럼 일대)",
+        "en": "Hòa Hiệp Nam (Phú Yên Vũng Tàu / Thọ Lâm)",
+        "vi": "Hòa Hiệp Nam (Vũng Tàu / Thọ Lâm ở Phú Yên)"
+      }
+    },
+    {
+      "id": "dien-duong",
+      "lat": 15.9218,
+      "lng": 108.3113,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://mapcarta.com/29683022",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-11-19",
+      "label": {
+        "ko": "디엔즈엉 (하미 일대)",
+        "en": "Điện Dương (Hà My area)",
+        "vi": "Điện Dương (khu vực Hà My)"
+      }
+    },
+    {
+      "id": "tinh-khe",
+      "lat": 15.17558,
+      "lng": 108.87773,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://www.geonames.org/8673291/xa-tinh-khe.html",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-11-19",
+      "label": {
+        "ko": "띤케 (선미·미라이 일대)",
+        "en": "Tịnh Khê (Sơn Mỹ / Mỹ Lai area)",
+        "vi": "Tịnh Khê (khu vực Sơn Mỹ / Mỹ Lai)"
+      }
+    },
+    {
+      "id": "ba-dinh-square",
+      "lat": 21.03663,
+      "lng": 105.83648,
+      "precision": "landmark",
+      "sourceUrl": "https://archive-db.cseas.kyoto-u.ac.jp/hanoidb/E/files/Hanoi%20Places%20of%20Interests%20with%20locations.pdf",
+      "label": {
+        "ko": "하노이 바딘 광장",
+        "vi": "Quảng trường Ba Đình, Hà Nội",
+        "en": "Ba Đình Square, Hà Nội"
+      },
+      "country": "VN",
+      "approximate": true,
+      "checkedAt": "2026-11-20",
+      "sourceReviewScope": "web-page"
+    },
+    {
+      "id": "muong-thanh",
+      "lat": 21.38,
+      "lng": 103.03,
+      "precision": "region",
+      "sourceUrl": "https://mapcarta.com/29197090",
+      "label": {
+        "ko": "디엔비엔푸 므엉타인 일대",
+        "vi": "Khu vực Mường Thanh, Điện Biên Phủ",
+        "en": "Mường Thanh area, Điện Biên Phủ"
+      },
+      "country": "VN",
+      "approximate": true,
+      "checkedAt": "2026-11-20",
+      "sourceReviewScope": "web-page"
+    },
+    {
+      "id": "quang-duc-memorial",
+      "lat": 10.77535,
+      "lng": 106.6868,
+      "precision": "landmark",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q119404409",
+      "label": {
+        "ko": "틱꽝득 기념비 일대",
+        "vi": "Khu vực đài tưởng niệm Thích Quảng Đức",
+        "en": "Thích Quảng Đức memorial area"
+      },
+      "country": "VN",
+      "approximate": true,
+      "checkedAt": "2026-11-20",
+      "sourceReviewScope": "web-page"
+    },
+    {
+      "id": "trang-bang",
+      "lat": 11.0302,
+      "lng": 106.3585,
+      "precision": "city",
+      "sourceUrl": "https://mapcarta.com/15473770",
+      "label": {
+        "ko": "떠이닌성 짱방",
+        "vi": "Trảng Bàng, Tây Ninh",
+        "en": "Trảng Bàng, Tây Ninh"
+      },
+      "country": "VN",
+      "approximate": true,
+      "checkedAt": "2026-11-20",
+      "sourceReviewScope": "web-page"
+    },
+    {
+      "id": "dallas",
+      "country": "US",
+      "lat": 32.78306,
+      "lng": -96.80667,
+      "sourceUrl": "https://www.geonames.org/4684888/dallas.html",
+      "label": {
+        "ko": "댈러스",
+        "vi": "Dallas",
+        "en": "Dallas"
+      },
+      "precision": "city",
+      "approximate": true,
+      "checkedAt": "2026-11-20",
+      "sourceReviewScope": "web-page"
+    },
+    {
+      "id": "cleveland",
+      "country": "US",
+      "lat": 41.4995,
+      "lng": -81.69541,
+      "sourceUrl": "https://www.geonames.org/5150529/cleveland.html",
+      "label": {
+        "ko": "클리블랜드",
+        "vi": "Cleveland",
+        "en": "Cleveland"
+      },
+      "precision": "city",
+      "approximate": true,
+      "checkedAt": "2026-11-20",
+      "sourceReviewScope": "web-page"
+    },
+    {
+      "id": "hanoi-city",
+      "country": "VN",
+      "lat": 21.0245,
+      "lng": 105.84117,
+      "sourceUrl": "https://www.geonames.org/1581130/hanoi.html",
+      "label": {
+        "ko": "하노이",
+        "vi": "Hà Nội",
+        "en": "Hà Nội"
+      },
+      "precision": "city",
+      "approximate": true,
+      "checkedAt": "2026-11-20",
+      "sourceReviewScope": "web-page"
+    },
+    {
+      "id": "geneva-city",
+      "country": "CH",
+      "lat": 46.20222,
+      "lng": 6.14569,
+      "sourceUrl": "https://www.geonames.org/2660646/geneva.html",
+      "label": {
+        "ko": "제네바",
+        "vi": "Genève",
+        "en": "Geneva"
+      },
+      "precision": "city",
+      "approximate": true,
+      "checkedAt": "2026-11-20",
+      "sourceReviewScope": "web-page"
+    },
+    {
+      "id": "gangjeong",
+      "country": "KR",
+      "lat": 33.24695,
+      "lng": 126.48927,
+      "sourceUrl": "https://mapcarta.com/N415164509",
+      "label": {
+        "ko": "제주 서귀포 강정동",
+        "vi": "Gangjeong-dong, Seogwipo, Jeju",
+        "en": "Gangjeong-dong, Seogwipo, Jeju"
+      },
+      "precision": "commune",
+      "approximate": true,
+      "checkedAt": "2026-11-20",
+      "sourceReviewScope": "web-page"
+    },
+    {
+      "id": "ninh-than-khanh-hoa",
+      "country": "VN",
+      "lat": 12.528,
+      "lng": 109.0911,
+      "precision": "commune",
+      "approximate": true,
+      "sourceUrl": "https://mapcarta.com/29831684",
+      "sourceReviewScope": "web-entry",
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "닌턴사 (쩝레촌 일대)",
+        "vi": "Xã Ninh Thân (khu vực Chấp Lễ)",
+        "en": "Ninh Thân commune (Chấp Lễ area)"
+      }
+    },
+    {
+      "id": "go-boi-plain",
+      "lat": 13.9,
+      "lng": 109.21667,
+      "country": "VN",
+      "precision": "region",
+      "sourceUrl": "https://mapcarta.com/15508764",
+      "sourceReviewScope": "gazetteer-entry",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "고보이 평야 일대",
+        "vi": "Khu vực đồng bằng Gò Bồi",
+        "en": "Gò Bồi plain area"
+      }
+    },
+    {
+      "id": "tuy-phuoc",
+      "lat": 13.84564,
+      "lng": 109.15275,
+      "country": "VN",
+      "precision": "district",
+      "sourceUrl": "https://www.geonames.org/1905552/tuy-phuoc-district.html",
+      "sourceReviewScope": "gazetteer-entry",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "옛 뚜이프억현 (뇨럼 마을 일대)",
+        "vi": "Huyện Tuy Phước cũ (khu vực làng Nho Lâm)",
+        "en": "Former Tuy Phước district (Nho Lâm area)"
+      }
+    },
+    {
+      "id": "son-tinh-district",
+      "lat": 15.1948,
+      "lng": 108.7192,
+      "country": "VN",
+      "precision": "district",
+      "sourceUrl": "https://mapcarta.com/16156908",
+      "sourceReviewScope": "gazetteer-entry",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "옛 선띤현 (증언에 나오는 지역)",
+        "vi": "Huyện Sơn Tịnh cũ (khu vực lời kể đề cập)",
+        "en": "Former Sơn Tịnh district (area described in testimony)"
+      }
+    },
+    {
+      "id": "dien-tho-quang-nam",
+      "lat": 15.8776,
+      "lng": 108.1823,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://mapcarta.com/es/29683006",
+      "sourceReviewScope": "gazetteer-entry",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "디엔토사 (투이보 일대)",
+        "vi": "Xã Điện Thọ (khu vực Thủy Bồ)",
+        "en": "Điện Thọ commune (Thủy Bồ area)"
+      }
+    },
+    {
+      "id": "tuy-hoa-city",
+      "lat": 13.09546,
+      "lng": 109.32094,
+      "country": "VN",
+      "precision": "city",
+      "sourceUrl": "https://www.geonames.org/1563281/tuy-hoa.html",
+      "label": {
+        "ko": "뚜이호아시 대표 위치",
+        "vi": "Vị trí đại diện Tuy Hòa",
+        "en": "Tuy Hòa city reference point"
+      },
+      "approximate": true,
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "kim-tai-hamlet",
+      "lat": 13.929167,
+      "lng": 109.135,
+      "country": "VN",
+      "precision": "hamlet",
+      "approximate": true,
+      "label": {
+        "ko": "낌따이촌",
+        "vi": "Thôn Kim Tài",
+        "en": "Kim Tài hamlet"
+      },
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Thong-tu-23-2015-TT-BTNMT-Danh-muc-dia-danh-dan-cu-son-van-lap-ban-do-phan-dat-lien-tinh-Binh-Dinh-278867.aspx",
+      "sourceReviewScope": "coordinate-table"
+    },
+    {
+      "id": "tho-tay-hamlet",
+      "lat": 15.215401,
+      "lng": 108.743358,
+      "country": "VN",
+      "precision": "hamlet",
+      "approximate": true,
+      "label": {
+        "ko": "토떠이촌",
+        "vi": "Thôn Thọ Tây",
+        "en": "Thọ Tây hamlet"
+      },
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://sontaythuong.quangngai.gov.vn/upload/2007044/20251019/PL%20theo%20CV-SVHTTDL-L%E1%BA%AFp%20%C4%91%E1%BA%B7t%20loa%20TT.pdf#page=9",
+      "sourceReviewScope": "coordinate-table"
+    },
+    {
+      "id": "phuoc-dong-an-hai",
+      "country": "VN",
+      "lat": 13.274722,
+      "lng": 109.306389,
+      "precision": "hamlet",
+      "approximate": true,
+      "label": {
+        "ko": "프억동촌",
+        "vi": "Thôn Phước Đồng",
+        "en": "Phước Đồng hamlet"
+      },
+      "sourceUrl": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Thong-tu-25-2015-TT-BTNMT-Danh-muc-dia-danh-dan-cu-thuy-van-lap-ban-do-phan-dat-lien-Phu-Yen-278868.aspx",
+      "checkedAt": "2026-12-05",
+      "sourceReviewScope": "coordinate-table"
+    },
+    {
+      "id": "duy-nghia",
+      "lat": 15.84346,
+      "lng": 108.37536,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://www.geonames.org/8668659/xa-duy-nghia.html",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "주이응이어",
+        "vi": "Duy Nghĩa",
+        "en": "Duy Nghĩa"
+      }
+    },
+    {
+      "id": "duy-trinh",
+      "lat": 15.81253,
+      "lng": 108.20195,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://www.geonames.org/8668653/xa-duy-trinh.html",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "주이찐",
+        "vi": "Duy Trinh",
+        "en": "Duy Trinh"
+      }
+    },
+    {
+      "id": "duy-hai",
+      "lat": 15.8458,
+      "lng": 108.4033,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://mapcarta.com/29682998",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "주이하이",
+        "vi": "Duy Hải",
+        "en": "Duy Hải"
+      }
+    },
+    {
+      "id": "cam-an-hoi-an",
+      "lat": 15.9042,
+      "lng": 108.3493,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://mapcarta.com/29683028",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "껌안 (호이안)",
+        "vi": "Cẩm An (Hội An)",
+        "en": "Cẩm An (Hội An)"
+      }
+    },
+    {
+      "id": "binh-duong-thang-binh",
+      "lat": 15.80188,
+      "lng": 108.39469,
+      "country": "VN",
+      "precision": "commune",
+      "sourceUrl": "https://www.geonames.org/8668610/xa-binh-duong.html",
+      "sourceReviewScope": "indexed-entry",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "빈즈엉 (탕빈)",
+        "vi": "Bình Dương (Thăng Bình)",
+        "en": "Bình Dương (Thăng Bình)"
+      }
+    },
+    {
+      "id": "qp-dong-hanh",
+      "lat": 15.871111,
+      "lng": 108.239722,
+      "precision": "hamlet",
+      "approximate": true,
+      "country": "VN",
+      "label": {
+        "ko": "동하인촌",
+        "vi": "Thôn Đồng Hạnh",
+        "en": "Đồng Hạnh hamlet"
+      },
+      "sourceUrl": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Thong-tu-29-2015-TT-BTNMT-Danh-muc-dia-danh-dan-cu-thuy-van-lap-ban-do-phan-dat-lien-Quang-Nam-278870.aspx",
+      "checkedAt": "2026-12-05",
+      "sourceReviewScope": "coordinate-table"
+    },
+    {
+      "id": "qp-la-tho",
+      "lat": 15.923611,
+      "lng": 108.197222,
+      "precision": "hamlet",
+      "approximate": true,
+      "country": "VN",
+      "label": {
+        "ko": "라토 지역 대표점(라토1촌)",
+        "vi": "Điểm đại diện vùng La Thọ (thôn La Thọ 1)",
+        "en": "La Thọ area (La Thọ 1 hamlet reference point)"
+      },
+      "sourceUrl": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Thong-tu-29-2015-TT-BTNMT-Danh-muc-dia-danh-dan-cu-thuy-van-lap-ban-do-phan-dat-lien-Quang-Nam-278870.aspx",
+      "checkedAt": "2026-12-05",
+      "sourceReviewScope": "coordinate-table"
+    },
+    {
+      "id": "qp-van-quat",
+      "lat": 15.830556,
+      "lng": 108.302222,
+      "precision": "hamlet",
+      "approximate": true,
+      "country": "VN",
+      "label": {
+        "ko": "반꾸엇촌",
+        "vi": "Thôn Vân Quật",
+        "en": "Vân Quật hamlet"
+      },
+      "sourceUrl": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Thong-tu-29-2015-TT-BTNMT-Danh-muc-dia-danh-dan-cu-thuy-van-lap-ban-do-phan-dat-lien-Quang-Nam-278870.aspx",
+      "checkedAt": "2026-12-05",
+      "sourceReviewScope": "coordinate-table"
+    },
+    {
+      "id": "qp-trang-tram",
+      "lat": 15.816111,
+      "lng": 108.361667,
+      "precision": "hamlet",
+      "approximate": true,
+      "country": "VN",
+      "label": {
+        "ko": "락꺼우촌(짱쩜 일대)",
+        "vi": "Thôn Lạc Câu (vùng Trảng Trầm)",
+        "en": "Lạc Câu hamlet (Trảng Trầm area)"
+      },
+      "sourceUrl": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Thong-tu-29-2015-TT-BTNMT-Danh-muc-dia-danh-dan-cu-thuy-van-lap-ban-do-phan-dat-lien-Quang-Nam-278870.aspx",
+      "checkedAt": "2026-12-05",
+      "sourceReviewScope": "coordinate-table"
+    },
+    {
+      "id": "qp-duy-son-tra-chau",
+      "lat": 15.825,
+      "lng": 108.233056,
+      "precision": "hamlet",
+      "approximate": true,
+      "country": "VN",
+      "label": {
+        "ko": "짜쩌우촌",
+        "vi": "Thôn Trà Châu",
+        "en": "Trà Châu hamlet"
+      },
+      "sourceUrl": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Thong-tu-29-2015-TT-BTNMT-Danh-muc-dia-danh-dan-cu-thuy-van-lap-ban-do-phan-dat-lien-Quang-Nam-278870.aspx",
+      "checkedAt": "2026-12-05",
+      "sourceReviewScope": "coordinate-table"
+    },
+    {
+      "id": "my-long-cat-hung",
+      "country": "VN",
+      "precision": "hamlet",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2015-tt-btnmt-13278.htm",
+      "sourceReviewScope": "coordinate-table",
+      "label": {
+        "ko": "미롱",
+        "vi": "Mỹ Long",
+        "en": "Mỹ Long"
+      },
+      "lat": 13.979167,
+      "lng": 109.181667
+    },
+    {
+      "id": "nhon-hoa-1",
+      "country": "VN",
+      "precision": "hamlet",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2015-tt-btnmt-13560.htm",
+      "sourceReviewScope": "coordinate-table",
+      "label": {
+        "ko": "년호아1촌",
+        "vi": "Nhơn Hòa 1",
+        "en": "Nhơn Hòa 1"
+      },
+      "lat": 15.241667,
+      "lng": 108.846944
+    },
+    {
+      "id": "ha-tay-tinh-ha",
+      "country": "VN",
+      "precision": "hamlet",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2015-tt-btnmt-13560.htm",
+      "sourceReviewScope": "coordinate-table",
+      "label": {
+        "ko": "하떠이",
+        "vi": "Hà Tây",
+        "en": "Hà Tây"
+      },
+      "lat": 15.151389,
+      "lng": 108.738333
+    },
+    {
+      "id": "chau-thuan-bien",
+      "country": "VN",
+      "precision": "hamlet",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2015-tt-btnmt-13560.htm",
+      "sourceReviewScope": "coordinate-table",
+      "label": {
+        "ko": "쩌우투언비엔",
+        "vi": "Châu Thuận Biển",
+        "en": "Châu Thuận Biển"
+      },
+      "lat": 15.244444,
+      "lng": 108.923056
+    },
+    {
+      "id": "hoi-son-an-hoa",
+      "country": "VN",
+      "precision": "hamlet",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2015-tt-btnmt-13305.htm",
+      "sourceReviewScope": "coordinate-table",
+      "label": {
+        "ko": "호이선",
+        "vi": "Hội Sơn",
+        "en": "Hội Sơn"
+      },
+      "lat": 13.223611,
+      "lng": 109.294444
+    },
+    {
+      "id": "diem-hoi-an-hoa",
+      "country": "VN",
+      "precision": "hamlet",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2015-tt-btnmt-13305.htm",
+      "sourceReviewScope": "coordinate-table",
+      "label": {
+        "ko": "지엠호이",
+        "vi": "Diêm Hội",
+        "en": "Diêm Hội"
+      },
+      "lat": 13.249722,
+      "lng": 109.289167
+    },
+    {
+      "id": "phu-thuong-an-hoa",
+      "country": "VN",
+      "precision": "hamlet",
+      "approximate": true,
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2015-tt-btnmt-13305.htm",
+      "sourceReviewScope": "coordinate-table",
+      "label": {
+        "ko": "푸트엉",
+        "vi": "Phú Thường",
+        "en": "Phú Thường"
+      },
+      "lat": 13.245556,
+      "lng": 109.298333
+    },
+    {
+      "id": "cat-tien-phu-cat",
+      "lat": 13.94979,
+      "lng": 109.22362,
+      "label": {
+        "ko": "깟띠엔",
+        "vi": "Cát Tiến",
+        "en": "Cát Tiến"
+      },
+      "country": "VN",
+      "precision": "commune",
+      "approximate": true,
+      "sourceUrl": "https://www.geonames.org/8708496/xa-cat-tien.html",
+      "sourceReviewScope": "indexed-entry",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "cat-thang-phu-cat",
+      "lat": 13.94617,
+      "lng": 109.18365,
+      "label": {
+        "ko": "깟탕",
+        "vi": "Cát Thắng",
+        "en": "Cát Thắng"
+      },
+      "country": "VN",
+      "precision": "commune",
+      "approximate": true,
+      "sourceUrl": "https://www.geonames.org/8708495/xa-cat-thang.html",
+      "sourceReviewScope": "indexed-entry",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "hoa-my-dong",
+      "lat": 12.89858,
+      "lng": 109.19726,
+      "label": {
+        "ko": "호아미동",
+        "vi": "Hòa Mỹ Đông",
+        "en": "Hòa Mỹ Đông"
+      },
+      "country": "VN",
+      "precision": "commune",
+      "approximate": true,
+      "sourceUrl": "https://www.geonames.org/8719324/xa-hoa-my-gong.html",
+      "sourceReviewScope": "indexed-entry",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "quy-nhon-city",
+      "lat": 13.77648,
+      "lng": 109.22367,
+      "precision": "city",
+      "country": "VN",
+      "approximate": true,
+      "sourceUrl": "https://www.geonames.org/1568574/qui-nhon.html",
+      "sourceReviewScope": "gazetteer-entry",
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "꾸이년 도시 대표점",
+        "vi": "Điểm đại diện thành phố Quy Nhơn",
+        "en": "Quy Nhơn city reference point"
+      }
+    },
+    {
+      "id": "chu-prong-former-district",
+      "lat": 13.59976,
+      "lng": 107.81099,
+      "precision": "district",
+      "country": "VN",
+      "approximate": true,
+      "sourceUrl": "https://www.geonames.org/1904977/huy-n-ch-pr-ng.html",
+      "sourceReviewScope": "gazetteer-entry",
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "옛 쯔쁘롱현 대표점",
+        "vi": "Điểm đại diện huyện Chư Prông cũ",
+        "en": "Former Chư Prông district reference point"
+      }
+    },
+    {
+      "id": "an-khe-former-town",
+      "lat": 14.0067,
+      "lng": 108.6967,
+      "precision": "district",
+      "country": "VN",
+      "approximate": true,
+      "sourceUrl": "https://mapcarta.com/16155642",
+      "sourceReviewScope": "gazetteer-entry",
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "옛 안케 시사 대표점",
+        "vi": "Điểm đại diện thị xã An Khê cũ",
+        "en": "Former An Khê district-level town reference point"
+      }
+    },
+    {
+      "id": "binh-son-former-district",
+      "lat": 15.30902,
+      "lng": 108.7706,
+      "precision": "district",
+      "country": "VN",
+      "approximate": true,
+      "sourceUrl": "https://www.geonames.org/1905616/binh-son-district.html",
+      "sourceReviewScope": "gazetteer-entry",
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "옛 빈선현 대표점",
+        "vi": "Điểm đại diện huyện Bình Sơn cũ",
+        "en": "Former Bình Sơn district reference point"
+      }
+    },
+    {
+      "id": "cam-ranh-city",
+      "lat": 11.9,
+      "lng": 109.216667,
+      "precision": "city",
+      "country": "VN",
+      "approximate": true,
+      "sourceUrl": "https://ungegn.un.org/dashboard/cities/details?id=1209",
+      "sourceReviewScope": "gazetteer-entry",
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "깜라인 대표점",
+        "vi": "Điểm đại diện Cam Ranh",
+        "en": "Cam Ranh reference point"
+      }
+    },
+    {
+      "id": "nha-trang-city",
+      "lat": 12.25,
+      "lng": 109.183333,
+      "precision": "city",
+      "country": "VN",
+      "approximate": true,
+      "sourceUrl": "https://ungegn.un.org/dashboard/cities/details?id=1229",
+      "sourceReviewScope": "gazetteer-entry",
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "냐짱 대표점",
+        "vi": "Điểm đại diện Nha Trang",
+        "en": "Nha Trang reference point"
+      }
+    },
+    {
+      "id": "ninh-hoa-town",
+      "lat": 12.4934,
+      "lng": 109.1271,
+      "precision": "city",
+      "country": "VN",
+      "approximate": true,
+      "sourceUrl": "https://mapcarta.com/15489580",
+      "sourceReviewScope": "gazetteer-entry",
+      "checkedAt": "2026-12-05",
+      "label": {
+        "ko": "닌호아 대표점",
+        "vi": "Điểm đại diện Ninh Hòa",
+        "en": "Ninh Hòa reference point"
+      }
+    }
+  ],
+  "events": {
+    "e-geneva": {
+      "placeId": "geneva-city",
+      "placeEvidenceSourceIds": [
+        "pol-geneva"
+      ]
+    },
+    "e-tonkin": {
+      "placeId": "tonkin"
+    },
+    "e-danang": {
+      "placeId": "danang",
+      "placeEvidenceSourceIds": [
+        "unit-usmc-chronology",
+        "c-nara-middle"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-phong": {
+      "placeId": "dienban",
+      "placeEvidenceSourceIds": [
+        "s-ph-testimony",
+        "s-tribunal",
+        "s-judgment"
+      ]
+    },
+    "e-ha": {
+      "placeId": "dien-duong",
+      "placeEvidenceSourceIds": [
+        "s-ha-chronology",
+        "s-ha-testimony",
+        "s-kwon",
+        "ha-my-nhandan-2013"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-mylai": {
+      "placeId": "tinh-khe",
+      "placeEvidenceSourceIds": [
+        "s-my-lai",
+        "s-army-book",
+        "s-kwon",
+        "c-nara-middle"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-paris": {
+      "placeId": "paris"
+    },
+    "e-end": {
+      "placeId": "hcm",
+      "placeEvidenceSourceIds": [
+        "pol-end"
+      ]
+    },
+    "e-testimony": {
+      "placeId": "seoul"
+    },
+    "e-suit": {
+      "placeId": "seoul"
+    },
+    "e-first": {
+      "placeId": "seoul"
+    },
+    "e-appeal": {
+      "placeId": "seoul"
+    },
+    "e-tribunal": {
+      "placeId": "seoul"
+    },
+    "e-us-inaugural-1961": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "us-inaugural-1961"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-inaugural-1965": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "us-inaugural-1965"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-inaugural-1969": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "us-inaugural-1969"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-inaugural-1973": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "us-inaugural-1973"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-ann-arbor": {
+      "placeId": "ann-arbor",
+      "placeEvidenceSourceIds": [
+        "us-michigan-teachin"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-march69": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "c-nara-middle"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-jackson": {
+      "placeId": "jackson",
+      "placeEvidenceSourceIds": [
+        "us-jackson-1970"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-kerry": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "us-kerry-authentication"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-papers-ruling": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "us-papers-decision"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-war-powers": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "us-war-powers",
+        "c-nara-late"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-resolution": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "c-nara-early"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-teachin": {
+      "placeId": "berkeley",
+      "placeEvidenceSourceIds": [
+        "c-nara-middle"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-march65": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "c-nara-middle"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-king": {
+      "placeId": "new-york",
+      "placeEvidenceSourceIds": [
+        "c-nara-middle",
+        "en-stanford-beyond"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-pentagon": {
+      "placeId": "arlington",
+      "placeEvidenceSourceIds": [
+        "c-nara-middle"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-kent": {
+      "placeId": "kent",
+      "placeEvidenceSourceIds": [
+        "c-nara-late",
+        "en-kent-may4"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-us-veterans": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "c-nara-late"
+      ],
+      "checkedAt": "2026-10-20"
+    },
+    "e-khanh-lam": {
+      "placeId": "tinh-thien",
+      "placeEvidenceSourceIds": [
+        "v-khanh-lam-ptq"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-binh-hoa": {
+      "placeId": "binh-hoa",
+      "placeEvidenceSourceIds": [
+        "v-binh-hoa-tuoitre",
+        "v-binh-hoa-tourism"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-phuoc-binh": {
+      "placeId": "tinh-son",
+      "placeEvidenceSourceIds": [
+        "v-dien-phuoc-government",
+        "v-dien-phuoc-tourism"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-dien-nien": {
+      "placeId": "tinh-son",
+      "placeEvidenceSourceIds": [
+        "v-dien-phuoc-government",
+        "v-dien-phuoc-tourism"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-binh-an-go-dai": {
+      "placeId": "tay-vinh",
+      "placeEvidenceSourceIds": [
+        "v-binh-an-gialai"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-thanh-phong": {
+      "placeId": "thanh-phong",
+      "placeEvidenceSourceIds": [
+        "v-thanh-phong-vnexpress"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-son-thang": {
+      "placeId": "que-son",
+      "placeEvidenceSourceIds": [
+        "v-son-thang-marine-law"
+      ],
+      "checkedAt": "2026-11-19",
+      "additionalEvidence": [
+        {
+          "url": "https://www.marines.mil/Portals/1/Publications/U.S.%20Marines%20In%20Vietnam%20Vietmanization%20and%20Redeployment%201970-1971%20PCN%2019000309600_4.pdf",
+          "originalTitle": "U.S. Marines in Vietnam: Vietnamization and Redeployment, 1970–1971",
+          "reviewScope": "indexed-excerpt",
+          "note": {
+            "ko": "검색 발췌에서 꾸에선 현 당국이 사용한 선탕4 지명을 확인했다. 원 PDF는 미열람이며 현 대표점은 학살 현장이 아니다.",
+            "en": "Indexed excerpt identifies Sơn Thắng (4) as the name used by Quế Sơn District authorities. Original PDF unread; district anchor is not the killing site.",
+            "vi": "Trích chỉ mục xác nhận Sơn Thắng (4) là tên do chính quyền huyện Quế Sơn dùng. Chưa đọc PDF gốc; điểm huyện không là hiện trường."
+          }
+        }
+      ]
+    },
+    "e-vung-tau-phu-yen": {
+      "placeId": "hoa-hiep-nam-phu-yen",
+      "placeEvidenceSourceIds": [
+        "v-vung-tau-tho-lam-memorial"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-tho-lam": {
+      "placeId": "hoa-hiep-nam-phu-yen",
+      "placeEvidenceSourceIds": [
+        "v-vung-tau-tho-lam-memorial"
+      ],
+      "checkedAt": "2026-11-19"
+    },
+    "e-independence": {
+      "placeId": "ba-dinh-square",
+      "placeEvidenceSourceIds": [
+        "ph-ba-dinh"
+      ]
+    },
+    "e-dienbienphu": {
+      "placeId": "muong-thanh",
+      "placeEvidenceSourceIds": [
+        "ph-dien-sites"
+      ]
+    },
+    "e-quang-duc": {
+      "placeId": "quang-duc-memorial",
+      "placeEvidenceSourceIds": [
+        "ph-saigon-cable"
+      ]
+    },
+    "e-saigon-execution": {
+      "placeId": "hcm",
+      "placeEvidenceSourceIds": [
+        "ph-adams"
+      ]
+    },
+    "e-trang-bang": {
+      "placeId": "trang-bang",
+      "placeEvidenceSourceIds": [
+        "ph-trang-bang"
+      ]
+    },
+    "e-kim-phuc-paris": {
+      "placeId": "paris",
+      "placeEvidenceSourceIds": [
+        "ph-paris-ceremony"
+      ]
+    },
+    "e-us-jfk-assassination": {
+      "placeId": "dallas",
+      "placeEvidenceSourceIds": [
+        "mem-lbj",
+        "mem-sixth"
+      ]
+    },
+    "e-us-mylai-photos": {
+      "placeId": "cleveland",
+      "placeEvidenceSourceIds": [
+        "mem-haeberle"
+      ]
+    },
+    "e-us-mylai-poster": {
+      "placeId": "new-york",
+      "placeEvidenceSourceIds": [
+        "mem-poster-moma"
+      ]
+    },
+    "e-vn-unification": {
+      "placeId": "hanoi-city",
+      "placeEvidenceSourceIds": [
+        "mem-unification"
+      ]
+    },
+    "e-geneva-refugees": {
+      "placeId": "geneva-city",
+      "placeEvidenceSourceIds": [
+        "mem-geneva"
+      ]
+    },
+    "e-us-farmers-helicopters": {
+      "placeId": "new-york",
+      "placeEvidenceSourceIds": [
+        "mem-le-exhibit"
+      ]
+    },
+    "e-kr-vietnam-pieta": {
+      "placeId": "gangjeong",
+      "placeEvidenceSourceIds": [
+        "mem-pieta",
+        "mem-pieta-khan"
+      ]
+    },
+    "e-son-my-remembrance": {
+      "placeId": "tinh-khe",
+      "placeEvidenceSourceIds": [
+        "mem-sonmy",
+        "mem-sonmy-gov"
+      ]
+    },
+    "e-state-of-vietnam": {
+      "placeId": "paris",
+      "placeEvidenceSourceIds": [
+        "pol-bao"
+      ]
+    },
+    "e-first-assembly": {
+      "placeId": "hanoi-city",
+      "placeEvidenceSourceIds": [
+        "pol-venues"
+      ]
+    },
+    "e-khanh-coup": {
+      "placeId": "hcm",
+      "placeEvidenceSourceIds": [
+        "pol-khanh"
+      ]
+    },
+    "e-civilian-cabinet": {
+      "placeId": "hcm",
+      "placeEvidenceSourceIds": [
+        "pol-huong",
+        "pol-quat"
+      ]
+    },
+    "e-thieu-ky-directory": {
+      "placeId": "hcm",
+      "placeEvidenceSourceIds": [
+        "pol-directory"
+      ]
+    },
+    "e-drv-assembly-1960": {
+      "placeId": "hanoi-city",
+      "placeEvidenceSourceIds": [
+        "pol-venues"
+      ]
+    },
+    "e-drv-party-1960": {
+      "placeId": "hanoi-city",
+      "placeEvidenceSourceIds": [
+        "pol-congress"
+      ]
+    },
+    "e-drv-assembly-1964": {
+      "placeId": "hanoi-city",
+      "placeEvidenceSourceIds": [
+        "pol-venues"
+      ]
+    },
+    "e-drv-party-purge": {
+      "placeId": "hanoi-city",
+      "placeEvidenceSourceIds": [
+        "pol-party-debate"
+      ]
+    },
+    "e-drv-presidency-1969": {
+      "placeId": "hanoi-city",
+      "placeEvidenceSourceIds": [
+        "pol-venues"
+      ]
+    },
+    "e-drv-assembly-1971": {
+      "placeId": "hanoi-city",
+      "placeEvidenceSourceIds": [
+        "pol-venues"
+      ]
+    },
+    "e-drv-assembly-1975": {
+      "placeId": "hanoi-city",
+      "placeEvidenceSourceIds": [
+        "pol-venues"
+      ]
+    },
+    "e-diem-coup": {
+      "placeId": "hcm",
+      "placeEvidenceSourceIds": [
+        "pol-coup",
+        "pol-khanh"
+      ]
+    },
+    "e-us-peers-report": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "arc-peers-vol1"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-sonmy-reunion-2008": {
+      "placeId": "tinh-khe",
+      "placeEvidenceSourceIds": [
+        "arc-sonmy-2008",
+        "arc-do-ba-2009"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-chap-le": {
+      "placeId": "ninh-than-khanh-hoa",
+      "placeEvidenceSourceIds": [
+        "arc-vo-danh-chap-le",
+        "arc-ninhhoa-history"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-ha-phuoc-binh-petition-2026": {
+      "placeId": "seoul",
+      "placeEvidenceSourceIds": [
+        "arc-petition-foundation-2026",
+        "arc-petition-yonhap-2026"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-maengho-five": {
+      "placeId": "go-boi-plain",
+      "placeEvidenceSourceIds": [
+        "op-aks-maengho"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-nho-lam": {
+      "placeId": "tuy-phuoc",
+      "placeEvidenceSourceIds": [
+        "op-nholam-sggp",
+        "op-binhdinh-heritage-2024"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-nholam-remembrance-2021": {
+      "placeId": "tuy-phuoc",
+      "placeEvidenceSourceIds": [
+        "op-nholam-foundation"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-operation-dragon-eye": {
+      "placeId": "son-tinh-district",
+      "placeEvidenceSourceIds": [
+        "s-h21-inventory"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-dragon-eye-reporting-2000": {
+      "placeId": "son-tinh-district",
+      "placeEvidenceSourceIds": [
+        "s-h21-inventory"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-thuy-bo": {
+      "placeId": "dien-tho-quang-nam",
+      "placeEvidenceSourceIds": [
+        "arc-thuybo-ued",
+        "arc-thuybo-tienphong",
+        "arc-thuybo-danang"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-ha-my-memorial-2013": {
+      "placeId": "dien-duong",
+      "placeEvidenceSourceIds": [
+        "ha-my-nhandan-2013"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-ha-my-memorial-2018": {
+      "placeId": "dien-duong",
+      "placeEvidenceSourceIds": [
+        "ha-my-thanhnien-2018"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-ha-my-memorial-2023": {
+      "placeId": "dien-duong",
+      "placeEvidenceSourceIds": [
+        "ha-my-vnexpress-2023"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-phong-exhibition": {
+      "placeId": "seoul",
+      "placeEvidenceSourceIds": [
+        "press-tuoitre-phong-exhibition"
+      ]
+    },
+    "e-son-my-remembrance-2026": {
+      "placeId": "tinh-khe",
+      "placeEvidenceSourceIds": [
+        "press-quangngai-sonmy-2026"
+      ]
+    },
+    "e-van-buren-tuy-hoa": {
+      "placeId": "tuy-hoa-city",
+      "placeEvidenceSourceIds": [
+        "press-cmh-buying-time"
+      ]
+    },
+    "e-oh-jac-kyo": {
+      "placeId": "tuy-hoa-city",
+      "placeEvidenceSourceIds": [
+        "press-shim-operations"
+      ]
+    },
+    "e-hong-kil-dong": {
+      "placeId": "tuy-hoa-city",
+      "placeEvidenceSourceIds": [
+        "press-usmc-1967-chronology"
+      ]
+    },
+    "e-kim-tai": {
+      "placeId": "kim-tai-hamlet",
+      "placeEvidenceSourceIds": [
+        "arc-gialai-kimtai"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-tinh-tho": {
+      "placeId": "tho-tay-hamlet",
+      "placeEvidenceSourceIds": [
+        "arc-sontinh-sites",
+        "kv-157941413"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-binh-an-series": {
+      "placeId": "tay-vinh",
+      "placeEvidenceSourceIds": [
+        "kv-157941198"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-ganh-da-vung-bau": {
+      "placeId": "phuoc-dong-an-hai",
+      "placeEvidenceSourceIds": [
+        "kv-157941122",
+        "arc-phuyen-tuyan-sites"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-ha-quang": {
+      "placeId": "dien-duong",
+      "placeEvidenceSourceIds": [
+        "kv-157941397",
+        "kv-157941445",
+        "kv-157941140",
+        "kv-157941664",
+        "ha-my-tin",
+        "qn-ha-quang-cadn",
+        "qn-ha-quang-53"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-cam-an": {
+      "placeId": "cam-an-hoi-an",
+      "placeEvidenceSourceIds": [
+        "kv-157941389",
+        "kv-157941400",
+        "kv-157941138",
+        "kv-157941666"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-tran-thi-to-house": {
+      "placeId": "dienban",
+      "placeEvidenceSourceIds": [
+        "kv-157941415",
+        "kv-157941165",
+        "kv-157941164"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-duy-trinh": {
+      "placeId": "duy-trinh",
+      "placeEvidenceSourceIds": [
+        "kv-157941382",
+        "kv-157941386",
+        "kv-157941387",
+        "kv-157941154",
+        "kv-157941136",
+        "qn-duy-trinh-tuoitre",
+        "qn-duy-trinh-press-1"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-duy-nghia-hanh": {
+      "placeId": "duy-nghia",
+      "placeEvidenceSourceIds": [
+        "kv-157941142",
+        "kv-157941255",
+        "kv-157941384",
+        "kv-157941383",
+        "qn-provincial-sites"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-tay-son-tay-lieu": {
+      "placeId": "duy-hai",
+      "placeEvidenceSourceIds": [
+        "kv-157941406",
+        "kv-157941153",
+        "kv-157941171",
+        "kv-157941255",
+        "kv-157941383"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-duy-nghia-nho": {
+      "placeId": "duy-nghia",
+      "placeEvidenceSourceIds": [
+        "kv-157941398",
+        "kv-157941383",
+        "kv-157941139"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-duy-hai-dang-so": {
+      "placeId": "duy-hai",
+      "placeEvidenceSourceIds": [
+        "kv-157941399"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-duy-nghia-linh": {
+      "placeId": "duy-nghia",
+      "placeEvidenceSourceIds": [
+        "kv-157941383",
+        "qn-provincial-sites"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-binh-duong-dang-tra": {
+      "placeId": "binh-duong-thang-binh",
+      "placeEvidenceSourceIds": [
+        "kv-157941448",
+        "kv-157941170",
+        "qn-provincial-sites"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-binh-duong-nguyen-thep": {
+      "placeId": "binh-duong-thang-binh",
+      "placeEvidenceSourceIds": [
+        "kv-157941439",
+        "kv-157941270",
+        "qn-provincial-sites"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-binh-duong-nguyen-trai": {
+      "placeId": "binh-duong-thang-binh",
+      "placeEvidenceSourceIds": [
+        "kv-157941438",
+        "kv-157941269",
+        "kv-157941262",
+        "qn-provincial-sites"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-dong-hanh": {
+      "placeId": "qp-dong-hanh",
+      "placeEvidenceSourceIds": [
+        "kv-157941264",
+        "geo-quangnam-gazetteer-2015"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-la-tho": {
+      "placeId": "qp-la-tho",
+      "placeEvidenceSourceIds": [
+        "kv-157941178",
+        "geo-quangnam-gazetteer-2015"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-van-quat": {
+      "placeId": "qp-van-quat",
+      "placeEvidenceSourceIds": [
+        "kv-157941118",
+        "geo-quangnam-gazetteer-2015"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-trang-tram": {
+      "placeId": "qp-trang-tram",
+      "placeEvidenceSourceIds": [
+        "kv-157941254",
+        "geo-quangnam-gazetteer-2015",
+        "geo-trangtram-laccau"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-duy-son-tra-chau": {
+      "placeId": "qp-duy-son-tra-chau",
+      "placeEvidenceSourceIds": [
+        "kv-157941151",
+        "geo-quangnam-gazetteer-2015"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-tran-ke-dien-ban": {
+      "placeId": "dienban",
+      "placeEvidenceSourceIds": [
+        "kv-157941148"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-binh-hoa-2026": {
+      "placeId": "binh-hoa",
+      "placeEvidenceSourceIds": [
+        "press-binhhoa-2026"
+      ]
+    },
+    "e-my-long": {
+      "placeId": "my-long-cat-hung",
+      "placeEvidenceSourceIds": [
+        "kv-157941199"
+      ]
+    },
+    "e-dam-ba-o": {
+      "placeId": "nhon-hoa-1",
+      "placeEvidenceSourceIds": [
+        "kv-157941263"
+      ]
+    },
+    "e-ha-tay": {
+      "placeId": "ha-tay-tinh-ha",
+      "placeEvidenceSourceIds": [
+        "kv-157941392"
+      ]
+    },
+    "e-ganh-ca": {
+      "placeId": "chau-thuan-bien",
+      "placeEvidenceSourceIds": [
+        "kv-157941175"
+      ]
+    },
+    "e-hoi-son": {
+      "placeId": "hoi-son-an-hoa",
+      "placeEvidenceSourceIds": [
+        "kv-157941125"
+      ]
+    },
+    "e-diem-hoi": {
+      "placeId": "diem-hoi-an-hoa",
+      "placeEvidenceSourceIds": [
+        "kv-157941123"
+      ]
+    },
+    "e-phu-thuong": {
+      "placeId": "phu-thuong-an-hoa",
+      "placeEvidenceSourceIds": [
+        "kv-157941416"
+      ]
+    },
+    "e-duy-nghia-memorial-2017": {
+      "placeId": "duy-nghia",
+      "placeEvidenceSourceIds": [
+        "kv-157941402"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-vuon-kien": {
+      "placeId": "dienban",
+      "checkedAt": "2026-12-05",
+      "placeEvidenceSourceIds": [
+        "kv-157941449",
+        "mem-vuon-kien"
+      ]
+    },
+    "e-truong-thanh": {
+      "placeId": "cat-tien-phu-cat",
+      "checkedAt": "2026-12-05",
+      "placeEvidenceSourceIds": [
+        "kv-157941447",
+        "kv-157941374",
+        "mem-truong-thanh",
+        "op-nholam-sggp"
+      ]
+    },
+    "e-hung-tri": {
+      "placeId": "cat-thang-phu-cat",
+      "checkedAt": "2026-12-05",
+      "placeEvidenceSourceIds": [
+        "kv-157941427",
+        "mem-hung-tri",
+        "mem-binh-dinh-inventory"
+      ]
+    },
+    "e-tan-giang": {
+      "placeId": "tuy-phuoc",
+      "checkedAt": "2026-12-05",
+      "placeEvidenceSourceIds": [
+        "kv-157941407",
+        "kv-157941408",
+        "mem-binh-dinh-inventory"
+      ]
+    },
+    "e-go-mai-hoa-my": {
+      "placeId": "hoa-my-dong",
+      "checkedAt": "2026-12-05",
+      "placeEvidenceSourceIds": [
+        "kv-157941418",
+        "mem-phu-yen-inventory"
+      ]
+    },
+    "e-hoa-tay": {
+      "placeId": "son-tinh-district",
+      "checkedAt": "2026-12-05",
+      "placeEvidenceSourceIds": [
+        "kv-157941440",
+        "mem-son-tinh-inventory",
+        "mem-hoa-tay-tv",
+        "mem-hoa-tay-60"
+      ]
+    },
+    "e-quy-nhon-arrival-photo": {
+      "placeId": "quy-nhon-city",
+      "placeEvidenceSourceIds": [
+        "unit-nara-quy-nhon",
+        "unit-tpt-plummer"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-an-khe-arrival": {
+      "placeId": "an-khe-former-town",
+      "placeEvidenceSourceIds": [
+        "unit-cmh-airmobility",
+        "unit-nara-quy-nhon"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-rok-marines-quang-ngai": {
+      "placeId": "binh-son-former-district",
+      "placeEvidenceSourceIds": [
+        "unit-quang-ngai-provincial-report",
+        "unit-cmh-northern-provinces"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-iadrang": {
+      "placeId": "chu-prong-former-district",
+      "placeEvidenceSourceIds": [
+        "unit-gia-lai-ia-drang",
+        "unit-dpaa-ia-drang"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-offer-washington": {
+      "placeId": "washington",
+      "placeEvidenceSourceIds": [
+        "kr-frus-1961-247",
+        "kr-kdemo-debate"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-consent": {
+      "placeId": "seoul",
+      "placeEvidenceSourceIds": [
+        "c-nak-consent",
+        "kr-kdemo-debate"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-medical-saigon": {
+      "placeId": "hcm",
+      "placeEvidenceSourceIds": [
+        "kr-aks-deployment",
+        "op-dragon-defense-statistics"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-support-cabinet": {
+      "placeId": "seoul",
+      "placeEvidenceSourceIds": [
+        "kr-cabinet-16"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-support-consent": {
+      "placeId": "seoul",
+      "placeEvidenceSourceIds": [
+        "kr-cabinet-16",
+        "kr-kdemo-debate"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-dove-saigon": {
+      "placeId": "hcm",
+      "placeEvidenceSourceIds": [
+        "kr-kdemo-debate",
+        "op-dragon-defense-statistics",
+        "kr-aks-deployment"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-combat-consent": {
+      "placeId": "seoul",
+      "placeEvidenceSourceIds": [
+        "kr-kdemo-debate",
+        "kr-aks-deployment",
+        "op-dragon-defense-statistics"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-combat": {
+      "placeId": "cam-ranh-city",
+      "placeEvidenceSourceIds": [
+        "c-nak-dispatch",
+        "op-dragon-defense-statistics",
+        "kr-aks-deployment"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-capital-quy-nhon": {
+      "placeId": "quy-nhon-city",
+      "placeEvidenceSourceIds": [
+        "op-dragon-defense-statistics",
+        "kr-aks-deployment"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-reinforcements-vote": {
+      "placeId": "seoul",
+      "placeEvidenceSourceIds": [
+        "kr-frus-1966-81",
+        "kr-kdemo-debate",
+        "kr-aks-deployment",
+        "press-cmh-allied-participation"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-26th-quy-nhon": {
+      "placeId": "quy-nhon-city",
+      "placeEvidenceSourceIds": [
+        "op-dragon-defense-statistics",
+        "kr-aks-deployment"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-white-horse-ninh-hoa": {
+      "placeId": "ninh-hoa-town",
+      "placeEvidenceSourceIds": [
+        "kr-aks-deployment",
+        "press-cmh-allied-participation",
+        "op-dragon-defense-statistics"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    "e-kr-baek-ma-nine": {
+      "placeId": "nha-trang-city",
+      "placeEvidenceSourceIds": [
+        "op-dragon-defense-statistics",
+        "press-cmh-allied-participation"
+      ],
+      "checkedAt": "2026-12-05"
+    }
+  }
+}

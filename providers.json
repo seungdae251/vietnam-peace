@@ -1,0 +1,321 @@
+[
+  {
+    "id": "nara",
+    "url": "https://www.archives.gov/research/vietnam-war",
+    "domains": [
+      "archives.gov"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "state",
+    "url": "https://history.state.gov/",
+    "domains": [
+      "history.state.gov"
+    ],
+    "status": "reviewed-metadata",
+    "checkedAt": "2026-10-19",
+    "newspapers": false,
+    "accessStatus": "reviewed"
+  },
+  {
+    "id": "vnm",
+    "url": "https://baotanglichsu.vn/",
+    "domains": [
+      "baotanglichsu.vn"
+    ],
+    "status": "reviewed-metadata",
+    "checkedAt": "2026-10-19",
+    "newspapers": false,
+    "accessStatus": "reviewed"
+  },
+  {
+    "id": "nak",
+    "url": "https://theme.archives.go.kr/",
+    "domains": [
+      "archives.go.kr"
+    ],
+    "status": "reviewed-metadata",
+    "checkedAt": "2026-10-19",
+    "newspapers": false,
+    "accessStatus": "reviewed"
+  },
+  {
+    "id": "nikh",
+    "url": "https://db.history.go.kr/",
+    "domains": [
+      "history.go.kr"
+    ],
+    "status": "reviewed-metadata",
+    "checkedAt": "2026-10-19",
+    "newspapers": false,
+    "accessStatus": "reviewed"
+  },
+  {
+    "id": "kdemo",
+    "url": "https://dict.kdemo.or.kr/entry/156/",
+    "domains": [
+      "kdemo.or.kr"
+    ],
+    "status": "reviewed-metadata",
+    "checkedAt": "2026-10-19",
+    "newspapers": false,
+    "accessStatus": "reviewed"
+  },
+  {
+    "id": "mk",
+    "url": "https://www.mk.co.kr/news/economy/119261",
+    "domains": [
+      "mk.co.kr"
+    ],
+    "status": "reviewed-metadata",
+    "checkedAt": "2026-10-19",
+    "newspapers": true,
+    "accessStatus": "reviewed"
+  },
+  {
+    "id": "donga",
+    "url": "https://www.donga.com/archive/newslibrary/",
+    "domains": [
+      "donga.com"
+    ],
+    "status": "reviewed-metadata",
+    "checkedAt": "2026-10-19",
+    "newspapers": true,
+    "accessStatus": "reviewed"
+  },
+  {
+    "id": "foundation",
+    "url": "https://kovietpeace.org/",
+    "domains": [
+      "kovietpeace.org"
+    ],
+    "status": "reviewed-metadata",
+    "checkedAt": "2026-10-19",
+    "newspapers": false,
+    "accessStatus": "unavailable"
+  },
+  {
+    "id": "naver",
+    "url": "https://newslibrary.naver.com/",
+    "domains": [],
+    "status": "manual-search",
+    "checkedAt": "2026-10-19",
+    "newspapers": true,
+    "accessStatus": "reviewed"
+  },
+  {
+    "id": "nlk",
+    "url": "https://www.nl.go.kr/newspaper/",
+    "domains": [],
+    "status": "manual-search",
+    "checkedAt": "2026-10-19",
+    "newspapers": true,
+    "accessStatus": "reviewed"
+  },
+  {
+    "id": "stanford",
+    "url": "https://kinginstitute.stanford.edu/encyclopedia/beyond-vietnam",
+    "domains": [
+      "kinginstitute.stanford.edu"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "kent",
+    "url": "https://www.library.kent.edu/special-collections-and-archives/kent-state-shootings-may-4-collection",
+    "domains": [
+      "library.kent.edu"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": true,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "nsarchive",
+    "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/",
+    "domains": [
+      "nsarchive2.gwu.edu"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "wilson",
+    "url": "https://www.wilsoncenter.org/document-collections",
+    "domains": [
+      "wilsoncenter.org"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "awm",
+    "url": "https://www.awm.gov.au/articles/event/vietnam",
+    "domains": [
+      "awm.gov.au"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "nzhistory",
+    "url": "https://nzhistory.govt.nz/war/vietnam-war",
+    "domains": [
+      "nzhistory.govt.nz"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "uncpress",
+    "url": "https://uncpress.org/9780807882696/hanois-war/",
+    "domains": [
+      "uncpress.org"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "afsc",
+    "url": "https://afsc.org/theme/resisting-vietnam-war",
+    "domains": [
+      "afsc.org"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "uci",
+    "url": "https://omekas.lib.uci.edu/s/MyVietNamWar/page/home",
+    "domains": [
+      "omekas.lib.uci.edu"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "reviewed",
+    "checkedAt": "2026-10-19"
+  },
+  {
+    "id": "ttu",
+    "url": "https://vva.vietnam.ttu.edu/",
+    "domains": [
+      "vva.vietnam.ttu.edu"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "accessStatus": "catalog-index-reviewed",
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "folkways",
+    "url": "https://folkways.si.edu/kronos-quartet/my-lai-rinde-eckert-van-anh-vanessa-vo",
+    "domains": [
+      "folkways.si.edu"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "loc-collections",
+    "url": "https://www.loc.gov/item/afc2001001.31937/",
+    "domains": [
+      "loc.gov"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "umd-hornbake",
+    "url": "https://hornbakelibrary.wordpress.com/2013/10/15/analyzing-primary-sources-campus-protest-photographs/",
+    "domains": [
+      "hornbakelibrary.wordpress.com",
+      "digitalarchive.umd.edu",
+      "lib.umd.edu"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "vva",
+    "url": "https://vva.org/wp-content/uploads/2014/12/Education-Guidebook-3rd-edition.pdf#page=50",
+    "domains": [
+      "vva.org"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "husc-library",
+    "url": "https://lib.husc.edu.vn/digitaldocument/detail?fileid=103957&treeid=-1",
+    "domains": [
+      "lib.husc.edu.vn"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": false,
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "tuoi-tre",
+    "url": "https://tuoitre.vn/",
+    "domains": [
+      "tuoitre.vn"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": true,
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "lao-dong",
+    "url": "https://laodong.vn/",
+    "domains": [
+      "laodong.vn"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": true,
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "bao-quang-ngai",
+    "url": "https://baoquangngai.vn/",
+    "domains": [
+      "baoquangngai.vn"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": true,
+    "checkedAt": "2026-12-05"
+  },
+  {
+    "id": "bao-gia-lai",
+    "url": "https://baogialai.com.vn/",
+    "domains": [
+      "baogialai.com.vn"
+    ],
+    "status": "reviewed-metadata",
+    "newspapers": true,
+    "checkedAt": "2026-12-05"
+  }
+]

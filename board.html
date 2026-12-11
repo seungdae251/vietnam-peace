@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>조사 보드 · Bảng điều tra · Investigation board</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="board.css">
+  <link rel="stylesheet" href="reading.css">
+  <script type="module" src="reading-size.mjs"></script>
+  <script type="module" src="board.js"></script>
+</head>
+<body class="board-page">
+  <a class="skip" href="#board-main" data-i18n="skip">자료 탐색으로 건너뛰기</a>
+  <header class="site-header wrap">
+    <a id="archive-home" class="brand" href="./?lang=ko"><span class="brand-mark" aria-hidden="true">기</span><span data-i18n="brand">기억의 지형</span></a>
+    <label class="language-control"><span data-i18n="languageLabel">언어</span><select id="board-language" aria-label="Language / 언어 / Ngôn ngữ"><option value="ko">한국어</option><option value="en">English</option><option value="vi">Tiếng Việt</option></select></label><label class="language-control reading-control"><span data-i18n="readingSize">글자 크기</span><select id="reading-size"><option value="100">100%</option><option value="115">115%</option><option value="130">130%</option><option value="150">150%</option><option value="200">200%</option></select></label>
+  </header>
+  <main id="board-main" class="wrap">
+    <p class="eyebrow" data-i18n="boardTab"></p><h1 data-i18n="boardTitle"></h1><p class="board-intro" data-i18n="boardIntro"></p><p><a id="board-visual-link" href="visual-search.html?lang=ko" data-i18n="visualLink">주제어·트리 실험</a></p>
+    <div class="board-toolbar">
+      <label><span data-i18n="boardSelect"></span><select id="board-select"></select></label>
+      <button id="board-new" class="outline-button" data-i18n="boardNew"></button>
+      <button id="board-export" class="outline-button" data-i18n="boardExport"></button>
+      <label class="outline-button board-import"><span data-i18n="boardImport"></span><input id="board-import" type="file" accept=".json,application/json"></label>
+      <button id="board-undo" class="outline-button" data-i18n="boardUndo"></button>
+    </div>
+    <p id="storage-status" role="status"></p><p class="muted" data-i18n="boardStorageHelp"></p><p id="board-message" role="status" aria-live="polite"></p>
+    <div class="board-metadata">
+      <label><span data-i18n="boardTitleLabel"></span><input id="board-title" maxlength="120"></label>
+      <label><span data-i18n="boardQuestion"></span><textarea id="board-question" maxlength="2000" rows="2" data-i18n-placeholder="boardQuestionHint"></textarea></label>
+      <label><span data-i18n="boardNotes"></span><textarea id="board-notes" maxlength="20000" rows="2"></textarea></label>
+    </div>
+    <p class="muted" data-i18n="boardPrivateCopy"></p>
+    <nav class="board-actions board-jumps"><a href="#board-query" data-i18n="boardSearch"></a><a href="#board-canvas" data-i18n="boardCanvas"></a><a href="#board-inspector" data-i18n="boardInspector"></a></nav>
+    <div class="investigation-layout">
+      <aside class="board-search-panel">
+        <h2 data-i18n="boardSearch"></h2>
+        <form id="board-search-form"><label for="board-query" data-i18n="boardSearch"></label><input id="board-query" type="search" maxlength="500" data-i18n-placeholder="boardSearchHint"><button class="primary-button" type="submit" data-i18n="boardSearchSubmit"></button></form>
+        <details><summary data-i18n="boardSavedQuery"></summary><div id="board-recent" class="board-actions"></div></details>
+        <fieldset id="board-scope"><legend data-i18n="boardScope"></legend>
+          <div id="board-countries" class="board-countries"></div>
+          <div class="board-years"><label><span data-i18n="fromYear"></span><input id="board-from" type="number" min="1800" max="2100"></label><label><span data-i18n="toYear"></span><input id="board-to" type="number" min="1800" max="2100"></label></div>
+          <label><span data-i18n="topicLabel"></span><select id="board-topic"></select></label>
+          <label><span data-i18n="boardKind"></span><select id="board-kind"></select></label>
+          <p class="muted" data-i18n="boardScopeHelp"></p>
+        </fieldset>
+        <p id="board-result-count" role="status"></p><div id="board-results"></div><button id="board-more" class="outline-button" data-i18n="boardMore"></button>
+      </aside>
+      <section class="board-workspace" aria-labelledby="board-count">
+        <div class="board-actions"><h2 id="board-count"></h2><select id="board-mode" data-i18n-aria-label="boardCanvas"></select><button id="board-fit" data-i18n="boardFit"></button><button id="board-zoom-in" data-i18n="boardZoomIn"></button><button id="board-zoom-out" data-i18n="boardZoomOut"></button></div>
+        <label class="board-check"><input id="board-context" type="checkbox"><span data-i18n="boardContextToggle"></span></label>
+        <div class="board-legend"><span class="archive" data-i18n="boardArchiveEdge"></span><span class="context" data-i18n="boardContextEdge"></span><span class="hypothesis" data-i18n="boardHypothesisEdge"></span></div>
+        <p id="board-time-help" class="muted" data-i18n="boardTimePrecision"></p><p class="muted" data-i18n="boardCanvasHelp"></p>
+        <div class="board-graph-wrap"><svg id="board-canvas" tabindex="0" role="group" data-i18n-aria-label="boardCanvas" viewBox="0 0 1250 650"></svg></div>
+        <div class="board-actions board-pan"><button data-pan="left" data-i18n="boardPanLeft"></button><button data-pan="right" data-i18n="boardPanRight"></button><button data-pan="up" data-i18n="boardPanUp"></button><button data-pan="down" data-i18n="boardPanDown"></button></div>
+        <div id="board-starters" class="board-actions"><button data-starter="1965" data-i18n="boardStarter1965"></button><button data-starter="brown" data-i18n="boardStarterBrown"></button><button data-starter="kent" data-i18n="boardStarterKent"></button></div>
+        <p id="board-empty" data-i18n="boardEmpty"></p>
+        <details><summary data-i18n="boardLinkTitle"></summary><p data-i18n="boardLinkHelp"></p><form id="board-link-form" class="board-link-form">
+          <label><span data-i18n="boardFrom"></span><select id="board-link-from" required></select></label><label><span data-i18n="boardTo"></span><select id="board-link-to" required></select></label>
+          <label><span data-i18n="boardLinkLabel"></span><input id="board-link-label" maxlength="160" required></label><label><span data-i18n="boardLinkNote"></span><textarea id="board-link-note" maxlength="5000" rows="2"></textarea></label>
+          <label><span data-i18n="boardLinkSources"></span><select id="board-link-sources" multiple size="3"></select></label><button class="primary-button" data-i18n="boardLinkSave"></button>
+        </form></details>
+        <details><summary data-i18n="boardPathTitle"></summary><p data-i18n="boardPathHelp"></p><form id="board-path-form" class="board-link-form"><label><span data-i18n="boardFrom"></span><select id="board-path-from" required></select></label><label><span data-i18n="boardTo"></span><select id="board-path-to" required></select></label><button data-i18n="boardFindPath"></button></form><div id="board-path-result"></div></details>
+        <button id="board-clear" class="text-button" data-i18n="boardClear"></button>
+      </section>
+      <aside id="board-inspector" class="board-inspector" aria-label="Inspect"></aside>
+    </div>
+  </main>
+  <noscript>JavaScript 필요 · Cần JavaScript · JavaScript required</noscript>
+</body>
+</html>

@@ -1,0 +1,6653 @@
+[
+  {
+    "id": "172602097",
+    "board": "testimony",
+    "originalTitle": "빈딘성 빈안학살 유가족 도안반엠(Đoàn Văn Em)",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 유가족 도안반엠(Đoàn Văn Em)",
+      "vi": "Đoàn Văn Em, thân nhân nạn nhân · Bình An, Bình Định",
+      "en": "Đoàn Văn Em, bereaved relative · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-02-26",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "172568579",
+    "board": "testimony",
+    "originalTitle": "빈딘성 낌따이학살 유가족 똥티텀(Tống Thị Thơm)",
+    "placeNames": [
+      "Bình Định",
+      "Kim Tài"
+    ],
+    "label": {
+      "ko": "빈딘성 낌따이학살 유가족 똥티텀(Tống Thị Thơm)",
+      "vi": "Tống Thị Thơm, thân nhân nạn nhân · Kim Tài, Bình Định",
+      "en": "Tống Thị Thơm, bereaved relative · Kim Tài, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-01-09",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "172440927",
+    "board": "testimony",
+    "originalTitle": "빈딘성 낌따이학살 유가족 응우옌티민응우옛(Nguyễn Thị Minh Nguyệt)",
+    "placeNames": [
+      "Bình Định",
+      "Kim Tài"
+    ],
+    "label": {
+      "ko": "빈딘성 낌따이학살 유가족 응우옌티민응우옛(Nguyễn Thị Minh Nguyệt)",
+      "vi": "Nguyễn Thị Minh Nguyệt, thân nhân nạn nhân · Kim Tài, Bình Định",
+      "en": "Nguyễn Thị Minh Nguyệt, bereaved relative · Kim Tài, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-01-09",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "172319185",
+    "board": "testimony",
+    "originalTitle": "푸옌성 토럼학살 유가족 부이티찐(Bùi Thị Chỉnh)",
+    "placeNames": [
+      "Phú Yên",
+      "Thọ Lâm"
+    ],
+    "label": {
+      "ko": "푸옌성 토럼학살 유가족 부이티찐(Bùi Thị Chỉnh)",
+      "vi": "Bùi Thị Chỉnh, thân nhân nạn nhân · Thọ Lâm, Phú Yên",
+      "en": "Bùi Thị Chỉnh, bereaved relative · Thọ Lâm, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-05-14",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "170858462",
+    "board": "testimony",
+    "originalTitle": "푸옌성 토럼학살 유가족 부이티농(Bùi Thị Nồng)",
+    "placeNames": [
+      "Phú Yên",
+      "Thọ Lâm"
+    ],
+    "label": {
+      "ko": "푸옌성 토럼학살 유가족 부이티농(Bùi Thị Nồng)",
+      "vi": "Bùi Thị Nồng, thân nhân nạn nhân · Thọ Lâm, Phú Yên",
+      "en": "Bùi Thị Nồng, bereaved relative · Thọ Lâm, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-05-14",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941271",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살, 하꽝학살 유가족 레꽁띤",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My",
+      "Hà Quảng"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살, 하꽝학살 유가족 레꽁띤",
+      "vi": "Lê Công Tín, thân nhân nạn nhân · Hà My, Hà Quảng, Quảng Nam",
+      "en": "Lê Công Tín, bereaved relative · Hà My, Hà Quảng, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-26",
+        "calendar": "lunar"
+      },
+      {
+        "date": "1968-02-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941270",
+    "board": "testimony",
+    "originalTitle": "꽝남성 응우옌탭 할아버지 집, 마당, 방공호 학살 유가족 레티히엔",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 응우옌탭 할아버지 집, 마당, 방공호 학살 유가족 레티히엔",
+      "vi": "Lê Thị Hiền, thân nhân nạn nhân · nhà, sân và hầm trú ẩn của Nguyễn Thép, Quảng Nam",
+      "en": "Lê Thị Hiền, bereaved relative · the house, yard and shelter of Nguyễn Thép, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941269",
+    "board": "testimony",
+    "originalTitle": "꽝남성 응우옌짜이 할아버지 집, 마당, 방공호 학살 피해자 판티도안",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 응우옌짜이 할아버지 집, 마당, 방공호 학살 피해자 판티도안",
+      "vi": "Phan Thị Đoàn, người bị hại trong vụ thảm sát · nhà, sân và hầm trú ẩn của Nguyễn Trái, Quảng Nam",
+      "en": "Phan Thị Đoàn, victim of the massacre · the house, yard and shelter of Nguyễn Trái, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941268",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 유가족 팜반닥",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 유가족 팜반닥",
+      "vi": "Phạm Văn Đắc, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Phạm Văn Đắc, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941200",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 유가족 응우옌반땀",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 유가족 응우옌반땀",
+      "vi": "Nguyễn Văn Tam, thân nhân nạn nhân · Hà My, Quảng Nam",
+      "en": "Nguyễn Văn Tam, bereaved relative · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941199",
+    "board": "testimony",
+    "originalTitle": "빈딘성 미롱촌 학살 유가족 판딘라인",
+    "placeNames": [
+      "Bình Định",
+      "Mỹ Long"
+    ],
+    "label": {
+      "ko": "빈딘성 미롱촌 학살 유가족 판딘라인",
+      "vi": "Phan Đình Lánh, thân nhân nạn nhân · Mỹ Long, Bình Định",
+      "en": "Phan Đình Lánh, bereaved relative · Mỹ Long, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-03-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941198",
+    "board": "testimony",
+    "originalTitle": "빈딘성 빈안학살 피해자 응우옌티몽린",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 피해자 응우옌티몽린",
+      "vi": "Nguyễn Thị Mộng Linh, người bị hại trong vụ thảm sát · Bình An, Bình Định",
+      "en": "Nguyễn Thị Mộng Linh, victim of the massacre · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-02-13",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941197",
+    "board": "testimony",
+    "originalTitle": "빈딘성 빈안학살 유가족 따오티옌",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 유가족 따오티옌",
+      "vi": "Tào Thị Yển, thân nhân nạn nhân · Bình An, Bình Định",
+      "en": "Tào Thị Yển, bereaved relative · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-02-15",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941267",
+    "board": "testimony",
+    "originalTitle": "빈딘성 빈안학살 유가족 응우옌티꾹",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 유가족 응우옌티꾹",
+      "vi": "Nguyễn Thị Cúc, thân nhân nạn nhân · Bình An, Bình Định",
+      "en": "Nguyễn Thị Cúc, bereaved relative · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941248",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 유가족 팜반하",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 유가족 팜반하",
+      "vi": "Phạm Văn Hà, thân nhân nạn nhân · Hà My, Quảng Nam",
+      "en": "Phạm Văn Hà, bereaved relative · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941266",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 피해자 응우옌티러이",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 피해자 응우옌티러이",
+      "vi": "Nguyễn Thị Lợi, người bị hại trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Nguyễn Thị Lợi, victim of the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941265",
+    "board": "testimony",
+    "originalTitle": "빈딘성 빈안학살 피해자 응우옌반띠엔",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 피해자 응우옌반띠엔",
+      "vi": "Nguyễn Văn Tiến, người bị hại trong vụ thảm sát · Bình An, Bình Định",
+      "en": "Nguyễn Văn Tiến, victim of the massacre · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941264",
+    "board": "testimony",
+    "originalTitle": "꽝남성 동하인학살 유가족 쩐쑤언민",
+    "placeNames": [
+      "Quảng Nam",
+      "Đồng Hạnh"
+    ],
+    "label": {
+      "ko": "꽝남성 동하인학살 유가족 쩐쑤언민",
+      "vi": "Trần Xuân Minh, thân nhân nạn nhân · Đồng Hạnh, Quảng Nam",
+      "en": "Trần Xuân Minh, bereaved relative · Đồng Hạnh, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-02-24",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941263",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 담바오학살 유가족 판반타인",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Đám Bà Ó"
+    ],
+    "label": {
+      "ko": "꽝응아이성 담바오학살 유가족 판반타인 (담바오)",
+      "vi": "Phan Văn Thanh (Đám Bà Ó), thân nhân nạn nhân · Đám Bà Ó, Quảng Ngãi",
+      "en": "Phan Văn Thanh (Đám Bà Ó), bereaved relative · Đám Bà Ó, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-02-23",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941262",
+    "board": "testimony",
+    "originalTitle": "꽝남성 응우옌짜이 할아버지 집, 마당, 방공호 학살 유가족 판득테",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 응우옌짜이 할아버지 집, 마당, 방공호 학살 유가족 판득테",
+      "vi": "Phan Đức Thế, thân nhân nạn nhân · nhà, sân và hầm trú ẩn của Nguyễn Trái, Quảng Nam",
+      "en": "Phan Đức Thế, bereaved relative · the house, yard and shelter of Nguyễn Trái, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941261",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 도티낌리엔",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 도티낌리엔",
+      "vi": "Đổ Thị Kim Liên, thân nhân nạn nhân · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Đổ Thị Kim Liên, bereaved relative · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941260",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 피해자 쩐티선",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 피해자 쩐티선",
+      "vi": "Trần Thị Sơn, người bị hại trong vụ thảm sát · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Trần Thị Sơn, victim of the massacre · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941259",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 피해자 쩐반미",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 피해자 쩐반미",
+      "vi": "Trần Văn My, người bị hại trong vụ thảm sát · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Trần Văn My, victim of the massacre · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941258",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 피해자 응우옌타인끼",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 피해자 응우옌타인끼",
+      "vi": "Nguyễn Thanh Kỳ, người bị hại trong vụ thảm sát · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Nguyễn Thanh Kỳ, victim of the massacre · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941245",
+    "board": "testimony",
+    "originalTitle": "꽝남성 반꾸엇학살 유가족 응우옌티씨",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 유가족 응우옌티씨",
+      "vi": "Nguyễn Thị Xí, thân nhân nạn nhân · Văn Quật, Quảng Nam",
+      "en": "Nguyễn Thị Xí, bereaved relative · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941257",
+    "board": "testimony",
+    "originalTitle": "꽝남성 반꾸엇학살 피해자 쯔엉티중",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 피해자 쯔엉티중",
+      "vi": "Trương Thị Dũng, người bị hại trong vụ thảm sát · Văn Quật, Quảng Nam",
+      "en": "Trương Thị Dũng, victim of the massacre · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941256",
+    "board": "testimony",
+    "originalTitle": "꽝남성 반꾸엇학살 피해자 쯔엉떤트엉",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 피해자 쯔엉떤트엉",
+      "vi": "Trương Tấn Thương, người bị hại trong vụ thảm sát · Văn Quật, Quảng Nam",
+      "en": "Trương Tấn Thương, victim of the massacre · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941255",
+    "board": "testimony",
+    "originalTitle": "꽝남성 선비엔촌 한 할머니 방공호 학살과 떠이선떠이촌 리에우 할아버지 방공호 학살 유가족 레쯕",
+    "placeNames": [
+      "Quảng Nam",
+      "Tây Sơn Tây",
+      "Sơn Viên"
+    ],
+    "label": {
+      "ko": "꽝남성 선비엔촌 한 할머니 방공호 학살과 떠이선떠이촌 리에우 할아버지 방공호 학살 유가족 레쯕",
+      "vi": "Lê Trực, thân nhân nạn nhân · hầm trú ẩn của bà Hảnh (Sơn Viên), hầm trú ẩn của ông Lieu (Tây Sơn Tây), Quảng Nam",
+      "en": "Lê Trực, bereaved relative · the shelter of Hảnh (Sơn Viên), the shelter of Lieu (Tây Sơn Tây), Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-08-25",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1969-09-17",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941254",
+    "board": "testimony",
+    "originalTitle": "꽝남성 짱쩜학살 유가족 판반까",
+    "placeNames": [
+      "Quảng Nam",
+      "Trảng Trầm"
+    ],
+    "label": {
+      "ko": "꽝남성 짱쩜학살 유가족 판반까",
+      "vi": "Phan Văn Cả, thân nhân nạn nhân · Trảng Trầm, Quảng Nam",
+      "en": "Phan Văn Cả, bereaved relative · Trảng Trầm, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941253",
+    "board": "testimony",
+    "originalTitle": "꽝남성 짱쩜학살 유가족 판로이",
+    "placeNames": [
+      "Quảng Nam",
+      "Trảng Trầm"
+    ],
+    "label": {
+      "ko": "꽝남성 짱쩜학살 유가족 판로이",
+      "vi": "Phan Lội, thân nhân nạn nhân · Trảng Trầm, Quảng Nam",
+      "en": "Phan Lội, bereaved relative · Trảng Trầm, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941252",
+    "board": "testimony",
+    "originalTitle": "꽝남성 투이보학살 유가족 쯔엉더우",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 유가족 쯔엉더우",
+      "vi": "Trương Đấu, thân nhân nạn nhân · Thủy Bồ, Quảng Nam",
+      "en": "Trương Đấu, bereaved relative · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941251",
+    "board": "testimony",
+    "originalTitle": "꽝남성 투이보학살 유가족 쯔엉티더우",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 유가족 쯔엉티더우",
+      "vi": "Trương Thị Đẩu, thân nhân nạn nhân · Thủy Bồ, Quảng Nam",
+      "en": "Trương Thị Đẩu, bereaved relative · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941250",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 응우옌떤시",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 응우옌떤시",
+      "vi": "Nguyễn Tấn Sỹ, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Nguyễn Tấn Sỹ, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941249",
+    "board": "testimony",
+    "originalTitle": "빈딘성 빈안학살 피해자 판티부이",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 피해자 판티부이",
+      "vi": "Phan Thị Bui, người bị hại trong vụ thảm sát · Bình An, Bình Định",
+      "en": "Phan Thị Bui, victim of the massacre · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-02-15",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941247",
+    "board": "testimony",
+    "originalTitle": "빈딘성 빈안학살 유가족 팜티흐엉",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 유가족 팜티흐엉",
+      "vi": "Phạm Thị Hường, thân nhân nạn nhân · Bình An, Bình Định",
+      "en": "Phạm Thị Hường, bereaved relative · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-02-15",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941246",
+    "board": "testimony",
+    "originalTitle": "빈딘성 빈안학살 피해자 반쑤언꽁",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 피해자 반쑤언꽁",
+      "vi": "Văn Xuân Công, người bị hại trong vụ thảm sát · Bình An, Bình Định",
+      "en": "Văn Xuân Công, victim of the massacre · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-02-15",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941243",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 판반하인",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 판반하인",
+      "vi": "Phan Văn Hạnh, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Phan Văn Hạnh, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941244",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 판머우",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 판머우",
+      "vi": "Phan Mậu, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Phan Mậu, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941242",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 판반랑",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 판반랑",
+      "vi": "Phan Văn Lang, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Phan Văn Lang, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941241",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 판반타인",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 판반타인 (퐁니)",
+      "vi": "Phan Văn Thành (Phong Nhị), thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Phan Văn Thành (Phong Nhị), bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941240",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 응우옌딘꾸이",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 응우옌딘꾸이",
+      "vi": "Nguyễn Đình Quý, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Nguyễn Đình Quý, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941239",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 응우옌록",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 응우옌록",
+      "vi": "Nguyễn Lộc, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Nguyễn Lộc, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941238",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 응우옌티바",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 응우옌티바",
+      "vi": "Nguyễn Thị Ba, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Nguyễn Thị Ba, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941237",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 응우옌티호아",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 응우옌티호아 (퐁니)",
+      "vi": "Nguyễn Thị Hoa (Phong Nhị), thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Nguyễn Thị Hoa (Phong Nhị), bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941236",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 응우옌전",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 응우옌전",
+      "vi": "Nguyễn Dân, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Nguyễn Dân, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941235",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 레티쯩",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 레티쯩",
+      "vi": "Lê Thị Chừng, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Lê Thị Chừng, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941234",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 레딘딕",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 레딘딕",
+      "vi": "Lê Đình Đích, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Lê Đình Đích, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941233",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 찐티쓰",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 찐티쓰",
+      "vi": "Trịnh Thị Xử, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Trịnh Thị Xử, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941232",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 유가족 응우옌티로안",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 유가족 응우옌티로안",
+      "vi": "Nguyễn Thị Loan, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Nguyễn Thị Loan, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941231",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 찐꽝호아",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 찐꽝호아",
+      "vi": "Trịnh Quang Hòa, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Trịnh Quang Hòa, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941230",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 찐트",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 찐트",
+      "vi": "Trịnh Thử, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Trịnh Thử, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941229",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 유가족 응우옌티브엄",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 유가족 응우옌티브엄",
+      "vi": "Nguyễn Thị Bươm, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Nguyễn Thị Bươm, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941228",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 유가족 럼티후에",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 유가족 럼티후에",
+      "vi": "Lâm Thị Huê, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Lâm Thị Huê, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941227",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 유가족 응우옌티즈엉",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 유가족 응우옌티즈엉",
+      "vi": "Nguyễn Thị Dương, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Nguyễn Thị Dương, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941226",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 유가족 팜으우",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 유가족 팜으우",
+      "vi": "Phạm Ưu, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Phạm Ưu, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941225",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 유가족 팜티띠엔",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 유가족 팜티띠엔",
+      "vi": "Phạm Thị Tiên, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Phạm Thị Tiên, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941224",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 피해자 럼띠엔",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 피해자 럼띠엔",
+      "vi": "Lâm Tiến, người bị hại trong vụ thảm sát · Diên Niên, Quảng Ngãi",
+      "en": "Lâm Tiến, victim of the massacre · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941223",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔 마을 학살 유가족 응오쯔",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔 마을 학살 유가족 응오쯔",
+      "vi": "Ngô Trự, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Ngô Trự, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-01-12",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941222",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 유가족 응우옌티르아",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 유가족 응우옌티르아",
+      "vi": "Nguyễn Thị Lưa, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Nguyễn Thị Lưa, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941221",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 유가족 판반득",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 유가족 판반득",
+      "vi": "Phan Văn Đức, thân nhân nạn nhân · Diên Niên, Quảng Ngãi",
+      "en": "Phan Văn Đức, bereaved relative · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941220",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 피해자 후인응옥또안",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 피해자 후인응옥또안",
+      "vi": "Huỳnh Ngọc Toản, người bị hại trong vụ thảm sát · Phước Bình, Quảng Ngãi",
+      "en": "Huỳnh Ngọc Toản, victim of the massacre · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941119",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 응우옌티찐",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 응우옌티찐",
+      "vi": "Nguyễn Thị Chín, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Nguyễn Thị Chín, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941219",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 후인응옥호앙",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 후인응옥호앙",
+      "vi": "Huỳnh Ngọc Hoàng, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Huỳnh Ngọc Hoàng, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941218",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 응우옌떤륵",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 응우옌떤륵",
+      "vi": "Nguyễn Tấn Lực, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Nguyễn Tấn Lực, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941217",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 따반팝",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 따반팝",
+      "vi": "Tạ Văn Pháp, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Tạ Văn Pháp, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941216",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 레반타인",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 레반타인",
+      "vi": "Lê Văn Thanh, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Lê Văn Thanh, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941215",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 응우옌반뚜언",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 응우옌반뚜언",
+      "vi": "Nguyễn Văn Tuấn, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Nguyễn Văn Tuấn, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941214",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 응우옌리",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 응우옌리",
+      "vi": "Nguyễn Lý, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Nguyễn Lý, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941213",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 레티르엉",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 레티르엉 (1950년생, 본문 베트남어 표기 Lê Thị Túc)",
+      "vi": "Hồ sơ Phước Bình, người sinh năm 1950 ghi tên Lê Thị Túc",
+      "en": "Phước Bình entry for the person born in 1950 listed as Lê Thị Túc"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941212",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 레티뚝",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 레티뚝 (프억빈, 1945년생)",
+      "vi": "Lê Thị Túc (Phước Bình, sinh năm 1945), thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Lê Thị Túc (Phước Bình, born 1945), bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941210",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 응우옌타인떰",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 응우옌타인떰",
+      "vi": "Nguyễn Thanh Tâm, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Nguyễn Thanh Tâm, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941211",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 부이득번",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 부이득번",
+      "vi": "Bui Đức Vân, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Bui Đức Vân, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941209",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 응우옌응아",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 응우옌응아",
+      "vi": "Nguyễn Nga, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Nguyễn Nga, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941208",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 피해자 보티리엠",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 피해자 보티리엠",
+      "vi": "Võ Thị Liêm, người bị hại trong vụ thảm sát · Phước Bình, Quảng Ngãi",
+      "en": "Võ Thị Liêm, victim of the massacre · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941130",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 응우옌티훙 유가족",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 응우옌티훙 유가족",
+      "vi": "Nguyễn Thị Hùng, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Nguyễn Thị Hùng, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941129",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 피해자 후인응옥후인",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 피해자 후인응옥후인",
+      "vi": "Huỳnh Ngọc Huỳnh, người bị hại trong vụ thảm sát · Phước Bình, Quảng Ngãi",
+      "en": "Huỳnh Ngọc Huỳnh, victim of the massacre · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941207",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 하떠이학살 유가족 응우옌중",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Hà Tây"
+    ],
+    "label": {
+      "ko": "꽝응아이성 하떠이학살 유가족 응우옌중",
+      "vi": "Nguyễn Dũng, thân nhân nạn nhân · Hà Tây, Quảng Ngãi",
+      "en": "Nguyễn Dũng, bereaved relative · Hà Tây, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-26",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941206",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 하떠이학살 유가족 쩐티키엣",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Hà Tây"
+    ],
+    "label": {
+      "ko": "꽝응아이성 하떠이학살 유가족 쩐티키엣",
+      "vi": "Trần Thị Khiết, thân nhân nạn nhân · Hà Tây, Quảng Ngãi",
+      "en": "Trần Thị Khiết, bereaved relative · Hà Tây, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-26",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941205",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 하떠이학살 유가족 박반쭈",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Hà Tây"
+    ],
+    "label": {
+      "ko": "꽝응아이성 하떠이학살 유가족 박반쭈",
+      "vi": "Bạch Văn Chu, thân nhân nạn nhân · Hà Tây, Quảng Ngãi",
+      "en": "Bạch Văn Chu, bereaved relative · Hà Tây, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-27",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941204",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 유가족 쩐티바",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 유가족 쩐티바",
+      "vi": "Trần Thị Ba, thân nhân nạn nhân · Hà My, Quảng Nam",
+      "en": "Trần Thị Ba, bereaved relative · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941203",
+    "board": "testimony",
+    "originalTitle": "하미학살 유가족 응우옌티뇨",
+    "placeNames": [
+      "Hà My"
+    ],
+    "label": {
+      "ko": "하미학살 유가족 응우옌티뇨",
+      "vi": "Nguyễn Thị Nhỏ, thân nhân nạn nhân · Hà My, Quảng Nam",
+      "en": "Nguyễn Thị Nhỏ, bereaved relative · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941202",
+    "board": "testimony",
+    "originalTitle": "하미학살 유가족 응우옌꼬이",
+    "placeNames": [
+      "Hà My"
+    ],
+    "label": {
+      "ko": "하미학살 유가족 응우옌꼬이",
+      "vi": "Nguyễn Cọi, thân nhân nạn nhân · Hà My, Quảng Nam",
+      "en": "Nguyễn Cọi, bereaved relative · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941192",
+    "board": "testimony",
+    "originalTitle": "하미학살 피해자 응우옌티봉",
+    "placeNames": [
+      "Hà My"
+    ],
+    "label": {
+      "ko": "하미학살 피해자 응우옌티봉",
+      "vi": "Nguyễn Thị Bông, người bị hại trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Nguyễn Thị Bông, victim of the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941201",
+    "board": "testimony",
+    "originalTitle": "하미학살 피해자 응우옌티본",
+    "placeNames": [
+      "Hà My"
+    ],
+    "label": {
+      "ko": "하미학살 피해자 응우옌티본",
+      "vi": "Nguyễn Thị Bôn, người bị hại trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Nguyễn Thị Bôn, victim of the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941196",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 카인럼학살 유가족 도런",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Khánh Lâm"
+    ],
+    "label": {
+      "ko": "꽝응아이성 카인럼학살 유가족 도런",
+      "vi": "Đỗ Lân, thân nhân nạn nhân · Khánh Lâm, Quảng Ngãi",
+      "en": "Đỗ Lân, bereaved relative · Khánh Lâm, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-28",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941195",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 카인럼학살 유가족 도티지아오",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Khánh Lâm"
+    ],
+    "label": {
+      "ko": "꽝응아이성 카인럼학살 유가족 도티지아오",
+      "vi": "Đỗ Thị Giáo, thân nhân nạn nhân · Khánh Lâm, Quảng Ngãi",
+      "en": "Đỗ Thị Giáo, bereaved relative · Khánh Lâm, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-28",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941194",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 카인럼학살 유가족 응오티럼",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Khánh Lâm"
+    ],
+    "label": {
+      "ko": "꽝응아이성 카인럼학살 유가족 응오티럼",
+      "vi": "Ngô Thị Lâm, thân nhân nạn nhân · Khánh Lâm, Quảng Ngãi",
+      "en": "Ngô Thị Lâm, bereaved relative · Khánh Lâm, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-28",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941193",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 카인럼학살 유가족 응오반끼엣",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Khánh Lâm"
+    ],
+    "label": {
+      "ko": "꽝응아이성 카인럼학살 유가족 응오반끼엣",
+      "vi": "Ngô Văn Kiệt, thân nhân nạn nhân · Khánh Lâm, Quảng Ngãi",
+      "en": "Ngô Văn Kiệt, bereaved relative · Khánh Lâm, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-28",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941191",
+    "board": "testimony",
+    "originalTitle": "꽝남성 반꾸엇학살 유가족 응우옌므어이",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 유가족 응우옌므어이",
+      "vi": "Nguyễn Mười, thân nhân nạn nhân · Văn Quật, Quảng Nam",
+      "en": "Nguyễn Mười, bereaved relative · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941190",
+    "board": "testimony",
+    "originalTitle": "꽝남성 주이탄학살 유가족 응우옌티호아",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Thành"
+    ],
+    "label": {
+      "ko": "꽝남성 주이탄학살 유가족 응우옌티호아 (주이탄)",
+      "vi": "Ngyễn Thị Hòa (Duy Thành), thân nhân nạn nhân · Duy Thành, Quảng Nam",
+      "en": "Ngyễn Thị Hòa (Duy Thành), bereaved relative · Duy Thành, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941189",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 빈호아학살 유가족 후인타인꽝",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 유가족 후인타인꽝",
+      "vi": "Huỳnh Thanh Quang, thân nhân nạn nhân · Bình Hòa, Quảng Ngãi",
+      "en": "Huỳnh Thanh Quang, bereaved relative · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-25",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941188",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 빈호아학살 유가족 쯔엉티하이",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 유가족 쯔엉티하이",
+      "vi": "Trương Thị Hai, thân nhân nạn nhân · Bình Hòa, Quảng Ngãi",
+      "en": "Trương Thị Hai, bereaved relative · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-25",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941187",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 빈호아학살 피해자 쯔엉반쯕",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 피해자 쯔엉반쯕",
+      "vi": "Trương Văn Chức, người bị hại trong vụ thảm sát · Bình Hòa, Quảng Ngãi",
+      "en": "Trương Văn Chức, victim of the massacre · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-25",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941186",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 빈호아학살 피해자 응우옌티방",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 피해자 응우옌티방",
+      "vi": "Nguyễn Thị Vàng, người bị hại trong vụ thảm sát · Bình Hòa, Quảng Ngãi",
+      "en": "Nguyễn Thị Vàng, victim of the massacre · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-25",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941185",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 빈호아학살 유가족 도안티언",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 유가족 도안티언",
+      "vi": "Đoàn Thị Ơn, thân nhân nạn nhân · Bình Hòa, Quảng Ngãi",
+      "en": "Đoàn Thị Ơn, bereaved relative · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-25",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941184",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 빈호아학살 피해자 도안년",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 피해자 도안년",
+      "vi": "Đoàn Nhân, người bị hại trong vụ thảm sát · Bình Hòa, Quảng Ngãi",
+      "en": "Đoàn Nhân, victim of the massacre · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-25",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941183",
+    "board": "testimony",
+    "originalTitle": "꽝남성 반꾸엇학살 유가족 응우옌티느아",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 유가족 응우옌티느아",
+      "vi": "Nguyễn Thị Nữa, thân nhân nạn nhân · Văn Quật, Quảng Nam",
+      "en": "Nguyễn Thị Nữa, bereaved relative · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-02-06",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941182",
+    "board": "testimony",
+    "originalTitle": "꽝남성 반꾸엇학살 유가족 응우옌티토이",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 유가족 응우옌티토이",
+      "vi": "Nguyễn Thị Thôi, thân nhân nạn nhân · Văn Quật, Quảng Nam",
+      "en": "Nguyễn Thị Thôi, bereaved relative · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-02-06",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941181",
+    "board": "testimony",
+    "originalTitle": "꽝남성 투이보학살 유가족 쯔엉티타",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 유가족 쯔엉티타",
+      "vi": "Trương Thị Tha, thân nhân nạn nhân · Thủy Bồ, Quảng Nam",
+      "en": "Trương Thị Tha, bereaved relative · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941180",
+    "board": "testimony",
+    "originalTitle": "꽝남상 투이보학살 유가족 쯔엉티따",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남상 투이보학살 유가족 쯔엉티따",
+      "vi": "Trương Thị Ta, thân nhân nạn nhân · Thủy Bồ, Quảng Nam",
+      "en": "Trương Thị Ta, bereaved relative · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941179",
+    "board": "testimony",
+    "originalTitle": "꽝남성 투이보학살 유가족 응우옌티땀",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 유가족 응우옌티땀",
+      "vi": "Nguyễn Thị Tám, thân nhân nạn nhân · Thủy Bồ, Quảng Nam",
+      "en": "Nguyễn Thị Tám, bereaved relative · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941178",
+    "board": "testimony",
+    "originalTitle": "꽝남성 라토학살 유가족 타이쯕",
+    "placeNames": [
+      "Quảng Nam",
+      "La Thọ"
+    ],
+    "label": {
+      "ko": "꽝남성 라토학살 유가족 타이쯕",
+      "vi": "Thái Chức, thân nhân nạn nhân · La Thọ, Quảng Nam",
+      "en": "Thái Chức, bereaved relative · La Thọ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-18",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941177",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 빈호아학살 피해자 응우옌타인뚜언",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 피해자 응우옌타인뚜언",
+      "vi": "Nguyễn Thanh Tuấn, người bị hại trong vụ thảm sát · Bình Hòa, Quảng Ngãi",
+      "en": "Nguyễn Thanh Tuấn, victim of the massacre · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-25",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941176",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 빈호아학살 유가족 응우옌니엠",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 유가족 응우옌니엠",
+      "vi": "Nguyễn Niệm, thân nhân nạn nhân · Bình Hòa, Quảng Ngãi",
+      "en": "Nguyễn Niệm, bereaved relative · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-25",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941175",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 가인까촌 학살 피해자 응우옌티아",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Gành Cả"
+    ],
+    "label": {
+      "ko": "꽝응아이성 가인까촌 학살 피해자 응우옌티아",
+      "vi": "Nguyễn Thị Á, người bị hại trong vụ thảm sát · Gành Cả, Quảng Ngãi",
+      "en": "Nguyễn Thị Á, victim of the massacre · Gành Cả, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-08-13",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941174",
+    "board": "testimony",
+    "originalTitle": "꽝남성 반꾸엇학살 유가족 쯔엉티아인",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 유가족 쯔엉티아인",
+      "vi": "Trương Thị Anh, thân nhân nạn nhân · Văn Quật, Quảng Nam",
+      "en": "Trương Thị Anh, bereaved relative · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-19",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941173",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 도끄엉",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 도끄엉",
+      "vi": "Đổ Cường, thân nhân nạn nhân · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Đổ Cường, bereaved relative · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941172",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 쩐티라인",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 쩐티라인",
+      "vi": "Trần Thị Lãnh, thân nhân nạn nhân · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Trần Thị Lãnh, bereaved relative · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941171",
+    "board": "testimony",
+    "originalTitle": "꽝남성 주이하이사 리에우 할아버지 방공호 학살 유가족 레룩",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Hải"
+    ],
+    "label": {
+      "ko": "꽝남성 주이하이사 리에우 할아버지 방공호 학살 유가족 레룩",
+      "vi": "Lê Lục, thân nhân nạn nhân · hầm trú ẩn của ông Lieu, Duy Hải, Quảng Nam",
+      "en": "Lê Lục, bereaved relative · the shelter of Lieu, Duy Hải, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-09-17",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941170",
+    "board": "testimony",
+    "originalTitle": "꽝남성 5촌 당짜 할아버지 방공호 학살 유가족 쩐티리",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 5촌 당짜 할아버지 방공호 학살 유가족 쩐티리",
+      "vi": "Trần Thị Lý, thân nhân nạn nhân · hầm trú ẩn của Đặng Trà, thôn 5, Quảng Nam",
+      "en": "Trần Thị Lý, bereaved relative · the shelter of Đặng Trà, hamlet 5, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-11-12",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941169",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 유가족 응우옌럽",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 유가족 응우옌럽",
+      "vi": "Nguyễn Lập, thân nhân nạn nhân · Hà My, Quảng Nam",
+      "en": "Nguyễn Lập, bereaved relative · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-22",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941168",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 쩐민",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 쩐민",
+      "vi": "Trần Minh, thân nhân nạn nhân · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Trần Minh, bereaved relative · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941167",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 피해자 부이티마이",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 피해자 부이티마이",
+      "vi": "Bùi Thị Mai, người bị hại trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Bùi Thị Mai, victim of the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-22",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941163",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 도티미레",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 유가족 도티미레",
+      "vi": "Đỗ Thị Mỹ Lệ, thân nhân nạn nhân · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Đỗ Thị Mỹ Lệ, bereaved relative · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941166",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 유가족 응우옌티홍",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 유가족 응우옌티홍",
+      "vi": "Nguyễn Thị Hồng, thân nhân nạn nhân · Hà My, Quảng Nam",
+      "en": "Nguyễn Thị Hồng, bereaved relative · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-22",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 2
+  },
+  {
+    "id": "157941165",
+    "board": "testimony",
+    "originalTitle": "꽝남성 또 할머니 집 학살 유가족 레흥",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 또 할머니 집 학살 유가족 레흥",
+      "vi": "Lê Hưng, thân nhân nạn nhân · nhà bà Trần Thị Tố, Quảng Nam",
+      "en": "Lê Hưng, bereaved relative · the home of Trần Thị Tố, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-07",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941164",
+    "board": "testimony",
+    "originalTitle": "꽝남성 또 할머니 집 학살 피해자 레티빈",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 또 할머니 집 학살 피해자 레티빈",
+      "vi": "Lê Thị Bình, người bị hại trong vụ thảm sát · nhà bà Trần Thị Tố, Quảng Nam",
+      "en": "Lê Thị Bình, victim of the massacre · the home of Trần Thị Tố, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-07",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941162",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 피해자 도반쯕",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 피해자 도반쯕",
+      "vi": "Đỗ Văn Chức, người bị hại trong vụ thảm sát · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Đỗ Văn Chức, victim of the massacre · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941161",
+    "board": "testimony",
+    "originalTitle": "꽝남성 라토학살 유가족 타이부이",
+    "placeNames": [
+      "Quảng Nam",
+      "La Thọ"
+    ],
+    "label": {
+      "ko": "꽝남성 라토학살 유가족 타이부이",
+      "vi": "Thái Vui, thân nhân nạn nhân · La Thọ, Quảng Nam",
+      "en": "Thái Vui, bereaved relative · La Thọ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-18",
+        "calendar": "unspecified"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941160",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 피해자 응우옌득상",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 피해자 응우옌득상",
+      "vi": "Nguyễn Đức Sang, người bị hại trong vụ thảm sát · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Nguyễn Đức Sang, victim of the massacre · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941159",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 응우옌티응이어",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 응우옌티응이어",
+      "vi": "Nguyễn Thị Nghĩa, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Nguyễn Thị Nghĩa, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941158",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 피해자 쩐반지엡",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 피해자 쩐반지엡",
+      "vi": "Trần Văn Diệp, người bị hại trong vụ thảm sát · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Trần Văn Diệp, victim of the massacre · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941157",
+    "board": "testimony",
+    "originalTitle": "꽝남성 주이선학살 유가족 판짜",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Sơn"
+    ],
+    "label": {
+      "ko": "꽝남성 주이선학살 유가족 판짜",
+      "vi": "Phan Trà, thân nhân nạn nhân · Duy Sơn, Quảng Nam",
+      "en": "Phan Trà, bereaved relative · Duy Sơn, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-09-01",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941156",
+    "board": "testimony",
+    "originalTitle": "푸옌성 가인다, 붕버우 학살 희생자 응오티페",
+    "placeNames": [
+      "Phú Yên",
+      "Gành Đá",
+      "Vũng Bầu"
+    ],
+    "label": {
+      "ko": "푸옌성 가인다, 붕버우 학살 희생자 응오티페",
+      "vi": "Hồ sơ về nạn nhân Ngô Thị Phê · Gành Đá, Vũng Bầu, Phú Yên",
+      "en": "Record of massacre victim Ngô Thị Phê · Gành Đá, Vũng Bầu, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-02-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941155",
+    "board": "testimony",
+    "originalTitle": "푸옌성 가인다, 붕버우 학살 희생자 응우옌끼엔",
+    "placeNames": [
+      "Phú Yên",
+      "Gành Đá",
+      "Vũng Bầu"
+    ],
+    "label": {
+      "ko": "푸옌성 가인다, 붕버우 학살 희생자 응우옌끼엔",
+      "vi": "Hồ sơ về nạn nhân Nguyễn Kiên · Gành Đá, Vũng Bầu, Phú Yên",
+      "en": "Record of massacre victim Nguyễn Kiên · Gành Đá, Vũng Bầu, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-02-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941154",
+    "board": "testimony",
+    "originalTitle": "꽝남성 주이찐학살 피해자 도안득",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Trinh"
+    ],
+    "label": {
+      "ko": "꽝남성 주이찐학살 피해자 도안득",
+      "vi": "Đoàn Đức, người bị hại trong vụ thảm sát · Duy Trinh, Quảng Nam",
+      "en": "Đoàn Đức, victim of the massacre · Duy Trinh, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-08-14",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941153",
+    "board": "testimony",
+    "originalTitle": "꽝남성 떠이선떠이촌 리에우 할아버지 방공호 학살 목격자 응우옌흐우마이",
+    "placeNames": [
+      "Quảng Nam",
+      "Tây Sơn Tây"
+    ],
+    "label": {
+      "ko": "꽝남성 떠이선떠이촌 리에우 할아버지 방공호 학살 목격자 응우옌흐우마이",
+      "vi": "Nguyễn Hữu Mai, nhân chứng · hầm trú ẩn của ông Lieu (Tây Sơn Tây), Quảng Nam",
+      "en": "Nguyễn Hữu Mai, eyewitness · the shelter of Lieu (Tây Sơn Tây), Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-09-17",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941152",
+    "board": "testimony",
+    "originalTitle": "꽝남성 짱쩜학살 유가족-목격자 레탄응이",
+    "placeNames": [
+      "Quảng Nam",
+      "Trảng Trầm"
+    ],
+    "label": {
+      "ko": "꽝남성 짱쩜학살 유가족-목격자 레탄응이",
+      "vi": "Lê Thanh Nghị, nhân chứng và thân nhân nạn nhân · Trảng Trầm, Quảng Nam",
+      "en": "Lê Thanh Nghị, eyewitness and bereaved relative · Trảng Trầm, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941151",
+    "board": "testimony",
+    "originalTitle": "꽝남성 주이선학살 유가족, 한국군 통역병 팜반랑",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Sơn"
+    ],
+    "label": {
+      "ko": "꽝남성 주이선학살 유가족, 한국군 통역병 팜반랑 (남베트남군 소속·학살 목격자)",
+      "vi": "Phạm Văn Lang, thân nhân nạn nhân, nhân chứng và thông dịch viên quân đội Việt Nam Cộng hòa biệt phái cho quân đội Hàn Quốc · Duy Sơn, Quảng Nam",
+      "en": "Phạm Văn Lang, bereaved relative, eyewitness and South Vietnamese military interpreter attached to South Korean forces · Duy Sơn, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-09-01",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941150",
+    "board": "testimony",
+    "originalTitle": "꽝남성 주이선학살 피해자 응우옌티자인",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Sơn"
+    ],
+    "label": {
+      "ko": "꽝남성 주이선학살 피해자 응우옌티자인",
+      "vi": "Nguyễn Thị Danh, người bị hại trong vụ thảm sát · Duy Sơn, Quảng Nam",
+      "en": "Nguyễn Thị Danh, victim of the massacre · Duy Sơn, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-01",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941149",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 유가족 레티티엣",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 유가족 레티티엣",
+      "vi": "Lê Thị Thiệt, thân nhân nạn nhân · Phước Bình, Quảng Ngãi",
+      "en": "Lê Thị Thiệt, bereaved relative · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-09",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941148",
+    "board": "testimony",
+    "originalTitle": "꽝남성 쭝학살 유가족 쩐께",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 쭝학살 유가족 쩐께",
+      "vi": "Hồ sơ thân nhân Trần Kế ở Điện Bàn",
+      "en": "Record of bereaved relative Trần Kế in Điện Bàn"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-04-16",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941147",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 희생자 하티지엔",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 희생자 하티지엔",
+      "vi": "Hồ sơ về nạn nhân Hà Thị Diên · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Record of massacre victim Hà Thị Diên · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941146",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 레딘믁",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 레딘믁",
+      "vi": "Lê Đình Mực, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Lê Đình Mực, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941145",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 유가족 레딘먼",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 유가족 레딘먼",
+      "vi": "Lê Đình Mận, thân nhân nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Lê Đình Mận, bereaved relative · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941144",
+    "board": "testimony",
+    "originalTitle": "꽝남성 당소 가족 학살 유가족 당민코아",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 당소 가족 학살 유가족 당민코아",
+      "vi": "Đặng Minh Khoa, thân nhân nạn nhân · gia đình Đặng Sỏ, Quảng Nam",
+      "en": "Đặng Minh Khoa, bereaved relative · the family of Đặng Sỏ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-12-30",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941143",
+    "board": "testimony",
+    "originalTitle": "꽝남성 반꾸엇학살 피해자 쯔엉반까",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 피해자 쯔엉반까",
+      "vi": "Trương Văn Cả, người bị hại trong vụ thảm sát · Văn Quật, Quảng Nam",
+      "en": "Trương Văn Cả, victim of the massacre · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-19",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941142",
+    "board": "testimony",
+    "originalTitle": "꽝남성 주이응이어학살 피해자 응우옌응옥통",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Nghĩa"
+    ],
+    "label": {
+      "ko": "꽝남성 주이응이어학살 피해자 응우옌응옥통",
+      "vi": "Nguyễn Ngọc Thông, người bị hại trong vụ thảm sát · Duy Nghĩa, Quảng Nam",
+      "en": "Nguyễn Ngọc Thông, victim of the massacre · Duy Nghĩa, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-08-25",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941141",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 피해자 응우옌티탄",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 피해자 응우옌티탄 (하미)",
+      "vi": "Nguyễn Thị Thanh (Hà My), người bị hại trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Nguyễn Thị Thanh (Hà My), victim of the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941140",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하꽝학살 유가족 팜티뜨",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà Quảng"
+    ],
+    "label": {
+      "ko": "꽝남성 하꽝학살 유가족 팜티뜨",
+      "vi": "Phạm Thị Tứ, thân nhân nạn nhân · Hà Quảng, Quảng Nam",
+      "en": "Phạm Thị Tứ, bereaved relative · Hà Quảng, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-02",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941139",
+    "board": "testimony",
+    "originalTitle": "꽝남성 주이응이어학살 유가족 응우옌떤꾸이",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Nghĩa"
+    ],
+    "label": {
+      "ko": "꽝남성 주이응이어학살 유가족 응우옌떤꾸이",
+      "vi": "Nguyễn Tân Quý, thân nhân nạn nhân · Duy Nghĩa, Quảng Nam",
+      "en": "Nguyễn Tân Quý, bereaved relative · Duy Nghĩa, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1969-11-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941138",
+    "board": "testimony",
+    "originalTitle": "꽝남성 호이안 껌안학살 유가족 즈엉독",
+    "placeNames": [
+      "Quảng Nam",
+      "Hội An",
+      "Cẩm An"
+    ],
+    "label": {
+      "ko": "꽝남성 호이안 껌안학살 유가족 즈엉독",
+      "vi": "Dương Đốc, thân nhân nạn nhân · Cẩm An, Hội An, Quảng Nam",
+      "en": "Dương Đốc, bereaved relative · Cẩm An, Hội An, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-01",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941137",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 피해자 응우옌반딘",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 피해자 응우옌반딘",
+      "vi": "Nguyễn Văn Định, người bị hại trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Nguyễn Văn Định, victim of the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941136",
+    "board": "testimony",
+    "originalTitle": "꽝남성 주이찐학살 피해자 도안응옥낌",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Trinh"
+    ],
+    "label": {
+      "ko": "꽝남성 주이찐학살 피해자 도안응옥낌",
+      "vi": "Đoàn Ngọc Kim, người bị hại trong vụ thảm sát · Duy Trinh, Quảng Nam",
+      "en": "Đoàn Ngọc Kim, victim of the massacre · Duy Trinh, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-08-15",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941135",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 피해자 팜티프엉",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 피해자 팜티프엉",
+      "vi": "Phạm Thị Phương, người bị hại trong vụ thảm sát · Phước Bình, Quảng Ngãi",
+      "en": "Phạm Thị Phương, victim of the massacre · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-26",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941134",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 프억빈학살 피해자 따티타오(Tạ Thị Thảo)",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 피해자 따티타오(Tạ Thị Thảo)",
+      "vi": "Tạ Thị Thảo, người bị hại trong vụ thảm sát · Phước Bình, Quảng Ngãi",
+      "en": "Tạ Thị Thảo, victim of the massacre · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-10-09",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941133",
+    "board": "testimony",
+    "originalTitle": "푸옌성 붕따우학살 피해자 응우옌흐우찐(Nguyen Huu Trinh)",
+    "placeNames": [
+      "Phú Yên",
+      "Vũng Tàu"
+    ],
+    "label": {
+      "ko": "푸옌성 붕따우학살 피해자 응우옌흐우찐(Nguyen Huu Trinh)",
+      "vi": "Nguyen Huu Trinh, người bị hại trong vụ thảm sát · Vũng Tàu, Phú Yên",
+      "en": "Nguyen Huu Trinh, victim of the massacre · Vũng Tàu, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-01-02",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941132",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 지엔니엔학살 피해자 팜티메오(Phạm Thị Mẹo)",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 피해자 팜티메오(Phạm Thị Mẹo)",
+      "vi": "Phạm Thị Mẹo, người bị hại trong vụ thảm sát · Diên Niên, Quảng Ngãi",
+      "en": "Phạm Thị Mẹo, victim of the massacre · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-11-13",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941131",
+    "board": "testimony",
+    "originalTitle": "푸옌성 붕따우학살 피해자 응우옌끼뚜언(Nguyễn Ký Tuấn)",
+    "placeNames": [
+      "Phú Yên",
+      "Vũng Tàu"
+    ],
+    "label": {
+      "ko": "푸옌성 붕따우학살 피해자 응우옌끼뚜언(Nguyễn Ký Tuấn)",
+      "vi": "Nguyễn Ký Tuấn, người bị hại trong vụ thảm sát · Vũng Tàu, Phú Yên",
+      "en": "Nguyễn Ký Tuấn, victim of the massacre · Vũng Tàu, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-01-02",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941128",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 하떠이학살 유가족 쩐티따이",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Hà Tây"
+    ],
+    "label": {
+      "ko": "꽝응아이성 하떠이학살 유가족 쩐티따이",
+      "vi": "Trần Thị Tại, thân nhân nạn nhân · Hà Tây, Quảng Ngãi",
+      "en": "Trần Thị Tại, bereaved relative · Hà Tây, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-09-26",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941127",
+    "board": "testimony",
+    "originalTitle": "꽝남성 투이보학살 피해자 쩐티념(Trần Thị Nhâm)",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 피해자 쩐티념(Trần Thị Nhâm)",
+      "vi": "Trần Thị Nhâm, người bị hại trong vụ thảm sát · Thủy Bồ, Quảng Nam",
+      "en": "Trần Thị Nhâm, victim of the massacre · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-21",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941126",
+    "board": "testimony",
+    "originalTitle": "푸옌성 토럼학살 유가족 응우옌흐우까(Nguyễn Hữu Cả)",
+    "placeNames": [
+      "Phú Yên",
+      "Thọ Lâm"
+    ],
+    "label": {
+      "ko": "푸옌성 토럼학살 유가족 응우옌흐우까(Nguyễn Hữu Cả)",
+      "vi": "Nguyễn Hữu Cả, thân nhân nạn nhân · Thọ Lâm, Phú Yên",
+      "en": "Nguyễn Hữu Cả, bereaved relative · Thọ Lâm, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-05-14",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941124",
+    "board": "testimony",
+    "originalTitle": "푸옌성 토럼학살 피해자 팜딘타오(Phạm Đình Thảo)",
+    "placeNames": [
+      "Phú Yên",
+      "Thọ Lâm"
+    ],
+    "label": {
+      "ko": "푸옌성 토럼학살 피해자 팜딘타오(Phạm Đình Thảo)",
+      "vi": "Phạm Đình Thảo, người bị hại trong vụ thảm sát · Thọ Lâm, Phú Yên",
+      "en": "Phạm Đình Thảo, victim of the massacre · Thọ Lâm, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-05-14",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941125",
+    "board": "testimony",
+    "originalTitle": "푸옌성 호이선학살 피해자 쩐민응옥(Trần Minh Ngọc)",
+    "placeNames": [
+      "Phú Yên",
+      "Hội Sơn"
+    ],
+    "label": {
+      "ko": "푸옌성 호이선학살 피해자 쩐민응옥(Trần Minh Ngọc)",
+      "vi": "Trần Minh Ngọc, người bị hại trong vụ thảm sát · Hội Sơn, Phú Yên",
+      "en": "Trần Minh Ngọc, victim of the massacre · Hội Sơn, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-03-09",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941123",
+    "board": "testimony",
+    "originalTitle": "푸옌성 지엠호이학살 유가족 응우옌탄럼(Nguyễn Thanh Lâm)",
+    "placeNames": [
+      "Phú Yên",
+      "Diêm Hội"
+    ],
+    "label": {
+      "ko": "푸옌성 지엠호이학살 유가족 응우옌탄럼(Nguyễn Thanh Lâm)",
+      "vi": "Nguyễn Thanh Lâm, thân nhân nạn nhân · Diêm Hội, Phú Yên",
+      "en": "Nguyễn Thanh Lâm, bereaved relative · Diêm Hội, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-03-10",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941122",
+    "board": "testimony",
+    "originalTitle": "푸옌성 가인다, 붕버우 학살 피해자 응우옌흐우크엉",
+    "placeNames": [
+      "Phú Yên",
+      "Gành Đá",
+      "Vũng Bầu"
+    ],
+    "label": {
+      "ko": "푸옌성 가인다, 붕버우 학살 피해자 응우옌흐우크엉",
+      "vi": "Nguyễn Hữu Khương, người bị hại trong vụ thảm sát · Gành Đá, Vũng Bầu, Phú Yên",
+      "en": "Nguyễn Hữu Khương, victim of the massacre · Gành Đá, Vũng Bầu, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-02-20",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941121",
+    "board": "testimony",
+    "originalTitle": "꽝남성 투이보학살 피해자 쯔엉티쭛",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 피해자 쯔엉티쭛",
+      "vi": "Trương Thị Chút, người bị hại trong vụ thảm sát · Thủy Bồ, Quảng Nam",
+      "en": "Trương Thị Chút, victim of the massacre · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-21",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941120",
+    "board": "testimony",
+    "originalTitle": "꽝남성 투이보학살 유가족 레티종(Lê Thị Dõng)",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 유가족 레티종(Lê Thị Dõng)",
+      "vi": "Lê Thị Dõng, thân nhân nạn nhân · Thủy Bồ, Quảng Nam",
+      "en": "Lê Thị Dõng, bereaved relative · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-21",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941118",
+    "board": "testimony",
+    "originalTitle": "꽝남성 반꾸엇학살 피해자 쯔엉티쑤옌",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 피해자 쯔엉티쑤옌",
+      "vi": "Trương Thị Xuyến, người bị hại trong vụ thảm sát · Văn Quật, Quảng Nam",
+      "en": "Trương Thị Xuyến, victim of the massacre · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-19",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941117",
+    "board": "testimony",
+    "originalTitle": "꽝남성 투이보학살 피해자 쯔엉티마이",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 피해자 쯔엉티마이",
+      "vi": "Trương Thị Mai, người bị hại trong vụ thảm sát · Thủy Bồ, Quảng Nam",
+      "en": "Trương Thị Mai, victim of the massacre · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-21",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941116",
+    "board": "testimony",
+    "originalTitle": "꽝남성 투이보학살 피해자 응우옌티니",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 피해자 응우옌티니",
+      "vi": "Nguyễn Thị Nhì, người bị hại trong vụ thảm sát · Thủy Bồ, Quảng Nam",
+      "en": "Nguyễn Thị Nhì, victim of the massacre · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1967-12-21",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941115",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 피해자 쯔엉티투(Trương Thị Thú)",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 피해자 쯔엉티투(Trương Thị Thú)",
+      "vi": "Trương Thị Thú, người bị hại trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Trương Thị Thú, victim of the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 2
+  },
+  {
+    "id": "157941114",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 피해자 쩐티드억",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 피해자 쩐티드억",
+      "vi": "Trần Thị Được, người bị hại trong vụ thảm sát · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Trần Thị Được, victim of the massacre · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941113",
+    "board": "testimony",
+    "originalTitle": "빈딘성 낌따이학살 피해자 찐티남",
+    "placeNames": [
+      "Bình Định",
+      "Kim Tài"
+    ],
+    "label": {
+      "ko": "빈딘성 낌따이학살 피해자 찐티남",
+      "vi": "Trịnh Thị Năm, người bị hại trong vụ thảm sát · Kim Tài, Bình Định",
+      "en": "Trịnh Thị Năm, victim of the massacre · Kim Tài, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-01-09",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941112",
+    "board": "testimony",
+    "originalTitle": "푸옌성 토럼학살 유가족 팜쭝",
+    "placeNames": [
+      "Phú Yên",
+      "Thọ Lâm"
+    ],
+    "label": {
+      "ko": "푸옌성 토럼학살 유가족 팜쭝",
+      "vi": "Phạm Trung, thân nhân nạn nhân · Thọ Lâm, Phú Yên",
+      "en": "Phạm Trung, bereaved relative · Thọ Lâm, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-05-14",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941111",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 피해자 당티카",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 피해자 당티카",
+      "vi": "Đăng Thị Khá, người bị hại trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Đăng Thị Khá, victim of the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941110",
+    "board": "testimony",
+    "originalTitle": "꽝남성 하미학살 피해자 팜티호아",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 피해자 팜티호아",
+      "vi": "Phạm Thị Hoa, người bị hại trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Phạm Thị Hoa, victim of the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-01-24",
+        "calendar": "lunar"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941109",
+    "board": "testimony",
+    "originalTitle": "꽝응아이성 빈호아학살 피해자 도안응이어",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 피해자 도안응이어",
+      "vi": "Đoàn Nghĩa, người bị hại trong vụ thảm sát · Bình Hòa, Quảng Ngãi",
+      "en": "Đoàn Nghĩa, victim of the massacre · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "endDate": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941108",
+    "board": "testimony",
+    "originalTitle": "빈딘성 빈안학살 피해자 응우옌떤런",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 피해자 응우옌떤런",
+      "vi": "Nguyễn Tấn Lân, người bị hại trong vụ thảm sát · Bình An, Bình Định",
+      "en": "Nguyễn Tấn Lân, victim of the massacre · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1966-02-13",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "157941107",
+    "board": "testimony",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 피해자 응우옌티탄",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 피해자 응우옌티탄 (퐁니)",
+      "vi": "Nguyễn Thị Thanh (Phong Nhị), người bị hại trong vụ thảm sát · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Nguyễn Thị Thanh (Phong Nhị), victim of the massacre · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ],
+    "imageCount": 1
+  },
+  {
+    "id": "161113169",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 카인럼학살 관련 우물",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Khánh Lâm"
+    ],
+    "label": {
+      "ko": "꽝응아이성 카인럼학살 관련 우물",
+      "vi": "Giếng gắn với vụ thảm sát · Khánh Lâm, Quảng Ngãi",
+      "en": "Well associated with the massacre · Khánh Lâm, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1966-08-14",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "161113130",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 카인럼학살 희생자 응오티리엔 가족묘",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Khánh Lâm"
+    ],
+    "label": {
+      "ko": "꽝응아이성 카인럼학살 희생자 응오티리엔 가족묘",
+      "vi": "Mộ gia đình Ngô Thị Liên · Khánh Lâm, Quảng Ngãi",
+      "en": "Family grave of Ngô Thị Liên · Khánh Lâm, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-08-14",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941450",
+    "board": "cenotaph",
+    "originalTitle": "카인호아성 쩝레학살 꽝롱사 뜨히에우 스님 추모탑",
+    "placeNames": [
+      "Khánh Hòa",
+      "Chấp Lễ"
+    ],
+    "label": {
+      "ko": "카인호아성 쩝레학살 꽝롱사 뜨히에우 스님 추모탑",
+      "vi": "Tháp tưởng niệm Hòa thượng Thích Từ Hiếu tại chùa Quang Long · Chấp Lễ, Khánh Hòa",
+      "en": "Memorial tower for Thích Từ Hiếu at Quang Long temple · Chấp Lễ, Khánh Hòa"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1967-10-26",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941449",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 끼엔 할아버지 집 마당 학살 위령비",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 끼엔 할아버지 집 마당 학살 위령비",
+      "vi": "Bia tưởng niệm · sân nhà Kiến, Quảng Nam",
+      "en": "Memorial stone · the yard of Kiến, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1968-04-10",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941448",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 당짜 할아버지 집, 마당, 방공호 학살 위령비",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 당짜 할아버지 집, 마당, 방공호 학살 위령비",
+      "vi": "Bia tưởng niệm · nhà, sân và hầm trú ẩn của Đặng Trà, Quảng Nam",
+      "en": "Memorial stone · the house, yard and shelter of Đặng Trà, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941447",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 쯔엉탄학살 집단묘지",
+    "placeNames": [
+      "Bình Định",
+      "Trường Thạnh"
+    ],
+    "label": {
+      "ko": "빈딘성 쯔엉탄학살 집단묘지",
+      "vi": "Mộ tập thể · Trường Thạnh, Bình Định",
+      "en": "Mass grave · Trường Thạnh, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-09-24",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941446",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 짱쩜학살 집단묘지",
+    "placeNames": [
+      "Quảng Nam",
+      "Trảng Trầm"
+    ],
+    "label": {
+      "ko": "꽝남성 짱쩜학살 집단묘지",
+      "vi": "Mộ tập thể · Trảng Trầm, Quảng Nam",
+      "en": "Mass grave · Trảng Trầm, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941445",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 하꽝학살 집단묘지",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà Quảng"
+    ],
+    "label": {
+      "ko": "꽝남성 하꽝학살 집단묘지",
+      "vi": "Mộ tập thể · Hà Quảng, Quảng Nam",
+      "en": "Mass grave · Hà Quảng, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1968-02-02",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941444",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 낌따이학살 집단묘지",
+    "placeNames": [
+      "Bình Định",
+      "Kim Tài"
+    ],
+    "label": {
+      "ko": "빈딘성 낌따이학살 집단묘지",
+      "vi": "Mộ tập thể · Kim Tài, Bình Định",
+      "en": "Mass grave · Kim Tài, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-09",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941443",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 뇨럼학살 집단묘지",
+    "placeNames": [
+      "Bình Định",
+      "Nho Lâm"
+    ],
+    "label": {
+      "ko": "빈딘성 뇨럼학살 집단묘지",
+      "vi": "Mộ tập thể · Nho Lâm, Bình Định",
+      "en": "Mass grave · Nho Lâm, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-03-23",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941442",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 담바오학살 희생자 묘지",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Đám Bà Ó"
+    ],
+    "label": {
+      "ko": "꽝응아이성 담바오학살 희생자 묘지",
+      "vi": "Nghĩa trang nạn nhân · Đám Bà Ó, Quảng Ngãi",
+      "en": "Cemetery for the victims · Đám Bà Ó, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1967-02-23",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941441",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 낌따이학살 증오탑",
+    "placeNames": [
+      "Bình Định",
+      "Kim Tài"
+    ],
+    "label": {
+      "ko": "빈딘성 낌따이학살 증오탑",
+      "vi": "Tháp căm thù · Kim Tài, Bình Định",
+      "en": "Tower commemorating the massacre (described as a “tower of hatred”) · Kim Tài, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-09",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941440",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 호아떠이학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Hòa Tây"
+    ],
+    "label": {
+      "ko": "꽝응아이성 호아떠이학살 위령비",
+      "vi": "Bia tưởng niệm · Hòa Tây, Quảng Ngãi",
+      "en": "Memorial stone · Hòa Tây, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-10-03",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941439",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 응우옌탭 할아버지 집, 마당, 방공호 학살 위령비",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 응우옌탭 할아버지 집, 마당, 방공호 학살 위령비",
+      "vi": "Bia tưởng niệm · nhà, sân và hầm trú ẩn của Nguyễn Thép, Quảng Nam",
+      "en": "Memorial stone · the house, yard and shelter of Nguyễn Thép, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941438",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 응우옌짜이 할아버지 집, 마당, 방공호 학살 위령비",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 응우옌짜이 할아버지 집, 마당, 방공호 학살 위령비",
+      "vi": "Bia tưởng niệm · nhà, sân và hầm trú ẩn của Nguyễn Trái, Quảng Nam",
+      "en": "Memorial stone · the house, yard and shelter of Nguyễn Trái, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941437",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 가인까촌 학살 희생자 집단 묘지",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Gành Cả"
+    ],
+    "label": {
+      "ko": "꽝응아이성 가인까촌 학살 희생자 집단 묘지",
+      "vi": "Mộ tập thể · Gành Cả, Quảng Ngãi",
+      "en": "Mass grave · Gành Cả, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1967-08-13",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941436",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 카인럼학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Khánh Lâm"
+    ],
+    "label": {
+      "ko": "꽝응아이성 카인럼학살 위령비",
+      "vi": "Bia tưởng niệm · Khánh Lâm, Quảng Ngãi",
+      "en": "Memorial stone · Khánh Lâm, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-08-14",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941435",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 지엔니엔학살 희생자 까오티덧 할머니 가족묘",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 희생자 까오티덧 할머니 가족묘",
+      "vi": "Mộ gia đình phía sau bia Diên Niên, hồ sơ 157941435",
+      "en": "Family grave behind the Diên Niên memorial, entry 157941435"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-11-13",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941434",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 지엔니엔학살 희생자 보티마이 할머니 가족묘와 제단",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 희생자 보티마이 할머니 가족묘와 제단",
+      "vi": "Mộ gia đình và bàn thờ tại Diên Niên",
+      "en": "Family grave and altar at Diên Niên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-11-13",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941433",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 지엔니엔학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 위령비",
+      "vi": "Bia tưởng niệm · Diên Niên, Quảng Ngãi",
+      "en": "Memorial stone · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-11-13",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941432",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 프억빈학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 위령비",
+      "vi": "Bia tưởng niệm · Phước Bình, Quảng Ngãi",
+      "en": "Memorial stone · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-11-09",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941431",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아 학살 중 하나인 꺼우 마을 학살의 동코 우물",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa",
+      "Cầu"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아 학살 중 하나인 꺼우 마을 학살의 동코 우물",
+      "vi": "Giếng Đồng Kho · xóm Cầu, Bình Hòa, Quảng Ngãi",
+      "en": "Đồng Kho well · Cầu hamlet, Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941429",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아사 학살 중 하나인 족릉학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa",
+      "Dốc Rừng"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아사 학살 중 하나인 족릉학살 위령비",
+      "vi": "Bia tưởng niệm · Dốc Rừng, Bình Hòa, Quảng Ngãi",
+      "en": "Memorial stone · Dốc Rừng, Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941430",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아사 학살 중 하나인 동쪼이즈아학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa",
+      "đồng Chồi Giữa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아사 학살 중 하나인 동쪼이즈아학살 위령비",
+      "vi": "Bia tưởng niệm · đồng Chồi Giữa, Bình Hòa, Quảng Ngãi",
+      "en": "Memorial stone · đồng Chồi Giữa, Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941428",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아 학살 중 하나인 꺼우 마을 학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa",
+      "Cầu"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아 학살 중 하나인 꺼우 마을 학살 위령비",
+      "vi": "Bia tưởng niệm · xóm Cầu, Bình Hòa, Quảng Ngãi",
+      "en": "Memorial stone · Cầu hamlet, Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941427",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 흥찌촌 학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Hưng Trị"
+    ],
+    "label": {
+      "ko": "빈딘성 흥찌촌 학살 위령비",
+      "vi": "Bia tưởng niệm · Hưng Trị, Bình Định",
+      "en": "Memorial stone · Hưng Trị, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-03-29",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941426",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 뇨럼학살 위령관",
+    "placeNames": [
+      "Bình Định",
+      "Nho Lâm"
+    ],
+    "label": {
+      "ko": "빈딘성 뇨럼학살 위령관",
+      "vi": "Nhà tưởng niệm · Nho Lâm, Bình Định",
+      "en": "Memorial hall · Nho Lâm, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-03-23",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941425",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 낌따이학살 위령관",
+    "placeNames": [
+      "Bình Định",
+      "Kim Tài"
+    ],
+    "label": {
+      "ko": "빈딘성 낌따이학살 위령관",
+      "vi": "Nhà tưởng niệm · Kim Tài, Bình Định",
+      "en": "Memorial hall · Kim Tài, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 4,
+    "reportedDates": [
+      {
+        "date": "1966-01-09",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941424",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 빈안학살 중 하나인 후인티본 할머니 집 마당 학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 중 하나인 후인티본 할머니 집 마당 학살 위령비",
+      "vi": "Bia tưởng niệm · sân nhà Huỳnh Thị Bốn, Bình An, Bình Định",
+      "en": "Memorial stone · the yard of Huỳnh Thị Bốn, Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-23",
+        "calendar": "gregorian",
+        "endDate": "1966-02-26"
+      }
+    ]
+  },
+  {
+    "id": "157941423",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 빈안학살 중 하나인 팜쯔엉 할아버지 집 마당 학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 중 하나인 팜쯔엉 할아버지 집 마당 학살 위령비",
+      "vi": "Bia tưởng niệm tại sân nhà ở Bình An",
+      "en": "Memorial in a household courtyard at Bình An"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-23",
+        "calendar": "gregorian",
+        "endDate": "1966-02-26"
+      }
+    ]
+  },
+  {
+    "id": "157941417",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 빈안학살 중 하나인 판반푹 할아버지 집 마당 학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 중 하나인 판반푹 할아버지 집 마당 학살 위령비",
+      "vi": "Bia tưởng niệm · sân nhà Phan Văn Phúc, Bình An, Bình Định",
+      "en": "Memorial stone · the yard of Phan Văn Phúc, Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-23",
+        "calendar": "gregorian",
+        "endDate": "1966-02-26"
+      }
+    ]
+  },
+  {
+    "id": "157941422",
+    "board": "cenotaph",
+    "originalTitle": "푸옌성 가인다, 붕버우학살 집단묘지",
+    "placeNames": [
+      "Phú Yên",
+      "Gành Đá",
+      "Vũng Bầu"
+    ],
+    "label": {
+      "ko": "푸옌성 가인다, 붕버우학살 집단묘지",
+      "vi": "Mộ tập thể · Gành Đá, Vũng Bầu, Phú Yên",
+      "en": "Mass grave · Gành Đá, Vũng Bầu, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1967-02-20",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941421",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 빈안학살 중의 하나인 쯔엉니엔 할아버지 집 마당 학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 중의 하나인 쯔엉니엔 할아버지 집 마당 학살 위령비",
+      "vi": "Bia tưởng niệm · sân nhà Trương Niên, Bình An, Bình Định",
+      "en": "Memorial stone · the yard of Trương Niên, Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-23",
+        "calendar": "gregorian",
+        "endDate": "1966-02-26"
+      }
+    ]
+  },
+  {
+    "id": "157941420",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 빈안학살 중의 하나인 쩐응오 할아버지 집 방공호 학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 중의 하나인 쩐응오 할아버지 집 방공호 학살 위령비",
+      "vi": "Bia tưởng niệm · hầm trú ẩn của Trần Ngô, Bình An, Bình Định",
+      "en": "Memorial stone · the shelter of Trần Ngô, Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-23",
+        "calendar": "gregorian",
+        "endDate": "1966-02-26"
+      }
+    ]
+  },
+  {
+    "id": "157941419",
+    "board": "cenotaph",
+    "originalTitle": "푸옌성 붕따우·토럼학살 위령비",
+    "placeNames": [
+      "Phú Yên",
+      "Vũng Tàu",
+      "Thọ Lâm"
+    ],
+    "label": {
+      "ko": "푸옌성 붕따우·토럼학살 위령비",
+      "vi": "Bia tưởng niệm · Vũng Tàu, Thọ Lâm, Phú Yên",
+      "en": "Memorial stone · Vũng Tàu, Thọ Lâm, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-02",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-05-14",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941418",
+    "board": "cenotaph",
+    "originalTitle": "푸옌성 호아미학살 응우옌반종 할아버지 가족묘",
+    "placeNames": [
+      "Phú Yên",
+      "Hòa Mỹ"
+    ],
+    "label": {
+      "ko": "푸옌성 호아미학살 응우옌반종 할아버지 가족묘",
+      "vi": "Mộ gia đình trong hồ sơ Hòa Mỹ, Phú Yên",
+      "en": "Family grave in the Hòa Mỹ record, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-22",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941416",
+    "board": "cenotaph",
+    "originalTitle": "푸옌성 호이선-지엠호이-푸트엉학살 통합 위령관",
+    "placeNames": [
+      "Phú Yên",
+      "Hội Sơn",
+      "Diêm Hội",
+      "Phú Thường"
+    ],
+    "label": {
+      "ko": "푸옌성 호이선-지엠호이-푸트엉학살 통합 위령관",
+      "vi": "Nhà tưởng niệm chung · Hội Sơn, Diêm Hội, Phú Thường, Phú Yên",
+      "en": "Shared memorial hall · Hội Sơn, Diêm Hội, Phú Thường, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1967-03-09",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1967-03-10",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1967-03-12",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941415",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 또 할머니 집 학살 위령비와 사당",
+    "placeNames": [
+      "Quảng Nam"
+    ],
+    "label": {
+      "ko": "꽝남성 또 할머니 집 학살 위령비와 사당",
+      "vi": "Bia tưởng niệm và miếu thờ · nhà bà Trần Thị Tố, Quảng Nam",
+      "en": "Memorial stone and shrine · the home of Trần Thị Tố, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1968-01-09",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941414",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 녓 할머니 마당 학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 녓 할머니 마당 학살 위령비",
+      "vi": "Bia tưởng niệm · sân nhà Nhất, Tịnh Thọ, Quảng Ngãi",
+      "en": "Memorial stone · the yard of Nhất, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "gregorian",
+        "endDate": "1966-10-18"
+      }
+    ]
+  },
+  {
+    "id": "157941413",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 중 하나인 버짜이 논 학살 위령비",
+      "vi": "Bia tưởng niệm · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Memorial stone · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1966-10-17",
+        "calendar": "gregorian",
+        "endDate": "1966-10-18"
+      }
+    ]
+  },
+  {
+    "id": "157941412",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 퐁니·퐁녓 학살 희생자 제단",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁녓 학살 희생자 제단",
+      "vi": "Bàn thờ tưởng niệm các nạn nhân · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Memorial altar for the victims · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941411",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아학살 중 하나인 족릉학살 희생자 집단묘지",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa",
+      "Dốc Rừng"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 중 하나인 족릉학살 희생자 집단묘지",
+      "vi": "Mộ tập thể · Dốc Rừng, Bình Hòa, Quảng Ngãi",
+      "en": "Mass grave · Dốc Rừng, Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941410",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아학살 중 하나인 족릉학살 희생자 찐티트 할머니 가족묘",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa",
+      "Dốc Rừng"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 중 하나인 족릉학살 희생자 찐티트 할머니 가족묘",
+      "vi": "Mộ gia đình ở Dốc Rừng, Bình Hòa",
+      "en": "Family grave at Dốc Rừng, Bình Hòa"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941409",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아학살 응우옌티라 가족묘",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 응우옌티라 가족묘",
+      "vi": "Mộ gia đình tại Bình Hòa, hồ sơ 157941409",
+      "en": "Family grave at Bình Hòa, entry 157941409"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941408",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 떤지앙학살 당티바 할머니 가족묘",
+    "placeNames": [
+      "Bình Định",
+      "Tân Giảng"
+    ],
+    "label": {
+      "ko": "빈딘성 떤지앙학살 당티바 할머니 가족묘",
+      "vi": "Mộ tám người cùng gia đình ở Tân Giảng",
+      "en": "The grave of eight members of one family in Tân Giảng"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1965-12-22",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941407",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 떤지앙학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Tân Giảng"
+    ],
+    "label": {
+      "ko": "빈딘성 떤지앙학살 위령비",
+      "vi": "Bia tưởng niệm · Tân Giảng, Bình Định",
+      "en": "Memorial stone · Tân Giảng, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1965-12-22",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941406",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 떠이선떠이촌 리에우 할아버지 방공호 학살 희생자 제단",
+    "placeNames": [
+      "Quảng Nam",
+      "Tây Sơn Tây"
+    ],
+    "label": {
+      "ko": "꽝남성 떠이선떠이촌 리에우 할아버지 방공호 학살 희생자 제단",
+      "vi": "Bàn thờ tưởng niệm các nạn nhân · hầm trú ẩn của ông Lieu (Tây Sơn Tây), Quảng Nam",
+      "en": "Memorial altar for the victims · the shelter of Lieu (Tây Sơn Tây), Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1969-09-17",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941405",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 빈안학살 중의 하나인 까인브엄 들판 학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Bình An",
+      "Cạnh Buồm"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 중의 하나인 까인브엄 들판 학살 위령비",
+      "vi": "Bia tưởng niệm · cánh đồng Cạnh Buồm, Bình An, Bình Định",
+      "en": "Memorial stone · the Cạnh Buồm field, Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-23",
+        "calendar": "gregorian",
+        "endDate": "1966-02-26"
+      }
+    ]
+  },
+  {
+    "id": "157941404",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 빈안학살 중의 하나인 송깐 시장 학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Bình An",
+      "Sông Cạn"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 중의 하나인 송깐 시장 학살 위령비",
+      "vi": "Bia tưởng niệm · chợ Sông Cạn, Bình An, Bình Định",
+      "en": "Memorial stone · the Sông Cạn market, Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-23",
+        "calendar": "gregorian",
+        "endDate": "1966-02-26"
+      }
+    ]
+  },
+  {
+    "id": "157941403",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 뇨럼학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Nho Lâm"
+    ],
+    "label": {
+      "ko": "빈딘성 뇨럼학살 위령비",
+      "vi": "Bia tưởng niệm · Nho Lâm, Bình Định",
+      "en": "Memorial stone · Nho Lâm, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-03-23",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941402",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 주이응이어-주이하이-주이탄-빈즈엉학살 통합 위령관",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Nghĩa",
+      "Duy Hải",
+      "Duy Thành",
+      "Bình Dương"
+    ],
+    "label": {
+      "ko": "꽝남성 주이응이어-주이하이-주이탄-빈즈엉학살 통합 위령관",
+      "vi": "Nhà tưởng niệm chung · Duy Nghĩa, Duy Thành, Bình Dương, Duy Hải, Quảng Nam",
+      "en": "Shared memorial hall · Duy Nghĩa, Duy Thành, Bình Dương, Duy Hải, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1968",
+        "endDate": "1971",
+        "calendar": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "157941401",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 투이보학살 위령비와 희생자 묘지",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 위령비와 희생자 묘지",
+      "vi": "Bia tưởng niệm và nghĩa trang nạn nhân · Thủy Bồ, Quảng Nam",
+      "en": "Memorial stone and cemetery for the victims · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1967-12-21",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941400",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 껌안학살 집단묘지",
+    "placeNames": [
+      "Quảng Nam",
+      "Cẩm An"
+    ],
+    "label": {
+      "ko": "꽝남성 껌안학살 집단묘지",
+      "vi": "Mộ tập thể · Cẩm An, Quảng Nam",
+      "en": "Mass grave · Cẩm An, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1968-01-30",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941399",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 주이하이사 당소 가족 학살 희생자 가족묘",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Hải"
+    ],
+    "label": {
+      "ko": "꽝남성 주이하이사 당소 가족 학살 희생자 가족묘",
+      "vi": "Mộ gia đình · gia đình Đặng Sỏ, Duy Hải, Quảng Nam",
+      "en": "Family grave · the family of Đặng Sỏ, Duy Hải, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1968-12-30",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941398",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 주이응이어학살 뇨 할아버지 방공호 희생자 사당",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Nghĩa"
+    ],
+    "label": {
+      "ko": "꽝남성 주이응이어학살 뇨 할아버지 방공호 희생자 사당",
+      "vi": "Miếu thờ những người thiệt mạng trong hầm trú ẩn của ông Nho · Duy Nghĩa, Quảng Nam",
+      "en": "Shrine to those killed in the shelter of Mr. Nho · Duy Nghĩa, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1969-11-12",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941397",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 하꽝학살 위령비",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà Quảng"
+    ],
+    "label": {
+      "ko": "꽝남성 하꽝학살 위령비",
+      "vi": "Bia tưởng niệm · Hà Quảng, Quảng Nam",
+      "en": "Memorial stone · Hà Quảng, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1968-02-02",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941396",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 위령비",
+      "vi": "Bia tưởng niệm · Bình Hòa, Quảng Ngãi",
+      "en": "Memorial stone · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941393",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아학살의 한 지점인 짭 할아버지의 집터에 세워진 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살의 한 지점인 짭 할아버지의 집터에 세워진 위령비",
+      "vi": "Bia tưởng niệm trên nền nhà ông Trắp · Bình Hòa, Quảng Ngãi",
+      "en": "Memorial stone on the site of Mr. Trắp’s house · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941395",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아학살 중 하나인 꺼우 마을 학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa",
+      "Cầu"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 중 하나인 꺼우 마을 학살 위령비",
+      "vi": "Bia tưởng niệm · xóm Cầu, Bình Hòa, Quảng Ngãi",
+      "en": "Memorial stone · Cầu hamlet, Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941394",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아학살 중 하나인 족릉학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa",
+      "Dốc Rừng"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 중 하나인 족릉학살 위령비",
+      "vi": "Bia tưởng niệm · Dốc Rừng, Bình Hòa, Quảng Ngãi",
+      "en": "Memorial stone · Dốc Rừng, Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941376",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아학살 쭈옹딘 폭탄 구덩이의 위령비와 집단 묘지",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa",
+      "Truông Đình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 쭈옹딘 폭탄 구덩이의 위령비와 집단 묘지",
+      "vi": "Bia tưởng niệm và mộ tập thể tại hố bom Truông Đình · Bình Hòa, Quảng Ngãi",
+      "en": "Memorial stone and mass grave at the Truông Đình bomb crater · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "157941392",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 하떠이학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Hà Tây"
+    ],
+    "label": {
+      "ko": "꽝응아이성 하떠이학살 위령비",
+      "vi": "Bia tưởng niệm · Hà Tây, Quảng Ngãi",
+      "en": "Memorial stone · Hà Tây, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-11-26",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941391",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 지엔니엔학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 위령비",
+      "vi": "Bia tưởng niệm · Diên Niên, Quảng Ngãi",
+      "en": "Memorial stone · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1966-11-13",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941390",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 프억빈학살 위령비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 위령비",
+      "vi": "Bia tưởng niệm · Phước Bình, Quảng Ngãi",
+      "en": "Memorial stone · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1966-10-09",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941385",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 반꾸엇학살 희생자 쯔엉티쑤옌 할머니 가족묘",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 희생자 쯔엉티쑤옌 할머니 가족묘",
+      "vi": "Mộ gia đình Trương Thị Xuyến · Văn Quật, Quảng Nam",
+      "en": "Family grave of Trương Thị Xuyến · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1968-01-19",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941389",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 호이안 껌안학살 위령비",
+    "placeNames": [
+      "Quảng Nam",
+      "Hội An",
+      "Cẩm An"
+    ],
+    "label": {
+      "ko": "꽝남성 호이안 껌안학살 위령비",
+      "vi": "Bia tưởng niệm · Cẩm An, Hội An, Quảng Nam",
+      "en": "Memorial stone · Cẩm An, Hội An, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1968-01-30",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941388",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 짱쩜학살 집단묘지 위령비",
+    "placeNames": [
+      "Quảng Nam",
+      "Trảng Trầm"
+    ],
+    "label": {
+      "ko": "꽝남성 짱쩜학살 집단묘지 위령비",
+      "vi": "Bia tưởng niệm tại mộ tập thể · Trảng Trầm, Quảng Nam",
+      "en": "Memorial stone at the mass grave · Trảng Trầm, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941387",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 주이찐학살 응우옌보이 할머니 가족묘",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Trinh"
+    ],
+    "label": {
+      "ko": "꽝남성 주이찐학살 응우옌보이 할머니 가족묘",
+      "vi": "Mộ gia đình Nguyễn Bồi · Duy Trinh, Quảng Nam",
+      "en": "Family grave of Nguyễn Bồi · Duy Trinh, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1968-08-15",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941386",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 주이찐학살 티에우 할머니 방공호 집단묘지",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Trinh"
+    ],
+    "label": {
+      "ko": "꽝남성 주이찐학살 티에우 할머니 방공호 집단묘지",
+      "vi": "Mộ tập thể tại hầm trú ẩn ở Duy Trinh",
+      "en": "Mass grave at a shelter in Duy Trinh"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1968-08-14",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941384",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 주이응이어학살 하인 할머니 방공호 집단 묘지",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Nghĩa"
+    ],
+    "label": {
+      "ko": "꽝남성 주이응이어학살 하인 할머니 방공호 집단 묘지",
+      "vi": "Mộ tập thể của những người thiệt mạng trong hầm trú ẩn của bà Hảnh · Duy Nghĩa, Quảng Nam",
+      "en": "Mass grave of those killed in the shelter of Hảnh · Duy Nghĩa, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1969-08-25",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941372",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 하미학살 집단 묘지",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 집단 묘지",
+      "vi": "Mộ tập thể · Hà My, Quảng Nam",
+      "en": "Mass grave · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1968-02-24",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941383",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 주이응이어학살 위령비",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Nghĩa"
+    ],
+    "label": {
+      "ko": "꽝남성 주이응이어학살 위령비",
+      "vi": "Bia tưởng niệm · Duy Nghĩa, Quảng Nam",
+      "en": "Memorial stone · Duy Nghĩa, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1969-08-25",
+        "calendar": "unspecified"
+      },
+      {
+        "date": "1969-09-17",
+        "calendar": "unspecified"
+      },
+      {
+        "date": "1969-11-12",
+        "calendar": "unspecified"
+      },
+      {
+        "date": "1971-01-31",
+        "calendar": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "157941382",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 주이찐학살 위령비",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Trinh"
+    ],
+    "label": {
+      "ko": "꽝남성 주이찐학살 위령비",
+      "vi": "Bia tưởng niệm · Duy Trinh, Quảng Nam",
+      "en": "Memorial stone · Duy Trinh, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1968-08-14",
+        "endDate": "1968-08-15",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941381",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 주이선학살 위령비",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Sơn"
+    ],
+    "label": {
+      "ko": "꽝남성 주이선학살 위령비",
+      "vi": "Bia tưởng niệm · Duy Sơn, Quảng Nam",
+      "en": "Memorial stone · Duy Sơn, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1968-09-01",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941380",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 반꾸엇학살 위령비",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 위령비",
+      "vi": "Bia tưởng niệm · Văn Quật, Quảng Nam",
+      "en": "Memorial stone · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1968-01-19",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941379",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 투이보학살 위령탑",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 위령탑",
+      "vi": "Tháp tưởng niệm · Thủy Bồ, Quảng Nam",
+      "en": "Memorial tower · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1967-12-21",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941378",
+    "board": "cenotaph",
+    "originalTitle": "푸옌성 붕따우·토럼학살 증오비",
+    "placeNames": [
+      "Phú Yên",
+      "Vũng Tàu",
+      "Thọ Lâm"
+    ],
+    "label": {
+      "ko": "푸옌성 붕따우·토럼학살 증오비",
+      "vi": "Bia căm thù · Vũng Tàu, Thọ Lâm, Phú Yên",
+      "en": "Stele commemorating the massacre (described as a “stele of hatred”) · Vũng Tàu, Thọ Lâm, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1966-01-02",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941377",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 짱쩜학살 죄악증거비",
+    "placeNames": [
+      "Quảng Nam",
+      "Trảng Trầm"
+    ],
+    "label": {
+      "ko": "꽝남성 짱쩜학살 죄악증거비",
+      "vi": "Bia ghi chứng tích tội ác · Trảng Trầm, Quảng Nam",
+      "en": "Stele recording evidence of the massacre · Trảng Trầm, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1969-10-03",
+        "calendar": "lunar"
+      }
+    ]
+  },
+  {
+    "id": "157941375",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 빈안학살 중 하나인 고자이학살 위령비",
+    "placeNames": [
+      "Bình Định",
+      "Bình An",
+      "Gò Dài"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 중 하나인 고자이학살 위령비",
+      "vi": "Bia tưởng niệm · Gò Dài, Bình An, Bình Định",
+      "en": "Memorial stone · Gò Dài, Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1,
+    "reportedDates": [
+      {
+        "date": "1966-01-23",
+        "calendar": "gregorian",
+        "endDate": "1966-02-26"
+      }
+    ]
+  },
+  {
+    "id": "157941374",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 쯔엉탄학살 위령관",
+    "placeNames": [
+      "Bình Định",
+      "Trường Thạnh"
+    ],
+    "label": {
+      "ko": "빈딘성 쯔엉탄학살 위령관",
+      "vi": "Nhà tưởng niệm · Trường Thạnh, Bình Định",
+      "en": "Memorial hall · Trường Thạnh, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 3,
+    "reportedDates": [
+      {
+        "date": "1966-09-24",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941373",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 낌따이학살 증오비",
+    "placeNames": [
+      "Bình Định",
+      "Kim Tài"
+    ],
+    "label": {
+      "ko": "빈딘성 낌따이학살 증오비",
+      "vi": "Bia căm thù · Kim Tài, Bình Định",
+      "en": "Stele commemorating the massacre (described as a “stele of hatred”) · Kim Tài, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1966-01-09",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941371",
+    "board": "cenotaph",
+    "originalTitle": "꽝응아이성 빈호아학살 증오비",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Bình Hòa"
+    ],
+    "label": {
+      "ko": "꽝응아이성 빈호아학살 증오비",
+      "vi": "Bia căm thù · Bình Hòa, Quảng Ngãi",
+      "en": "Stele commemorating the massacre (described as a “stele of hatred”) · Bình Hòa, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 5,
+    "reportedDates": [
+      {
+        "date": "1966-12-03",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-05",
+        "calendar": "gregorian"
+      },
+      {
+        "date": "1966-12-06",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941370",
+    "board": "cenotaph",
+    "originalTitle": "빈딘성 빈안학살 위령제단",
+    "placeNames": [
+      "Bình Định",
+      "Bình An"
+    ],
+    "label": {
+      "ko": "빈딘성 빈안학살 위령제단",
+      "vi": "Bàn thờ tưởng niệm các nạn nhân · Bình An, Bình Định",
+      "en": "Memorial altar for the victims · Bình An, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1966-01-23",
+        "calendar": "gregorian",
+        "endDate": "1966-02-26"
+      }
+    ]
+  },
+  {
+    "id": "157941369",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 위령비",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 위령비",
+      "vi": "Bia tưởng niệm · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Memorial stone · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2,
+    "reportedDates": [
+      {
+        "date": "1968-02-12",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "157941368",
+    "board": "cenotaph",
+    "originalTitle": "꽝남성 하미학살 위령비",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 위령비",
+      "vi": "Bia tưởng niệm · Hà My, Quảng Nam",
+      "en": "Memorial stone · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 4,
+    "reportedDates": [
+      {
+        "date": "1968-02-24",
+        "calendar": "gregorian"
+      }
+    ]
+  },
+  {
+    "id": "167360402",
+    "board": "data",
+    "originalTitle": "하미학살 그리고 평화 연대기",
+    "placeNames": [
+      "Hà My"
+    ],
+    "label": {
+      "ko": "하미학살 그리고 평화 연대기",
+      "vi": "Niên biểu vụ thảm sát Hà My và những hoạt động vì hòa bình",
+      "en": "A chronology of the Hà My massacre and subsequent peace efforts"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "166970644",
+    "board": "data",
+    "originalTitle": "[판결문] 判決文_(日本語) / 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 2심 판결문(2025년 1월) 일본어 번역본",
+    "placeNames": [
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "[판결문] 判決文_(日本語) / 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 2심 판결문(2025년 1월) 일본어 번역본",
+      "vi": "Vụ Nguyễn Thị Thanh (Phong Nhị) kiện Nhà nước Hàn Quốc đòi bồi thường cho vụ thảm sát Phong Nhị – Phong Nhất, bản án phúc thẩm tháng 1/2025 (bản dịch tiếng Nhật)",
+      "en": "Nguyễn Thị Thanh (Phong Nhị) v. Republic of Korea over the Phong Nhị and Phong Nhất massacre, appeal judgment, January 2025 (Japanese translation)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "166952061",
+    "board": "data",
+    "originalTitle": "[판결문] Bản phản quyết_(Tiếng Việt) / 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 2심 판결문(2025년 1월) 베트남어 번역본",
+    "placeNames": [
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "[판결문] Bản phản quyết_(Tiếng Việt) / 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 2심 판결문(2025년 1월) 베트남어 번역본",
+      "vi": "Vụ Nguyễn Thị Thanh (Phong Nhị) kiện Nhà nước Hàn Quốc đòi bồi thường cho vụ thảm sát Phong Nhị – Phong Nhất, bản án phúc thẩm tháng 1/2025 (bản dịch tiếng Việt)",
+      "en": "Nguyễn Thị Thanh (Phong Nhị) v. Republic of Korea over the Phong Nhị and Phong Nhất massacre, appeal judgment, January 2025 (Vietnamese translation)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "166717550",
+    "board": "data",
+    "originalTitle": "[판결문] Judgment_(English) / 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 2심 판결문(2025년 1월) 영어 번역본",
+    "placeNames": [
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "[판결문] Judgment_(English) / 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 2심 판결문(2025년 1월) 영어 번역본",
+      "vi": "Vụ Nguyễn Thị Thanh (Phong Nhị) kiện Nhà nước Hàn Quốc đòi bồi thường cho vụ thảm sát Phong Nhị – Phong Nhất, bản án phúc thẩm tháng 1/2025 (bản dịch tiếng Anh)",
+      "en": "Nguyễn Thị Thanh (Phong Nhị) v. Republic of Korea over the Phong Nhị and Phong Nhất massacre, appeal judgment, January 2025 (English translation)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941559",
+    "board": "data",
+    "originalTitle": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 항소심 판결문(2025년 1월)",
+    "placeNames": [
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 항소심 판결문(2025년 1월)",
+      "vi": "Vụ Nguyễn Thị Thanh (Phong Nhị) kiện Nhà nước Hàn Quốc đòi bồi thường cho vụ thảm sát Phong Nhị – Phong Nhất, bản án phúc thẩm tháng 1/2025 (bản tiếng Hàn)",
+      "en": "Nguyễn Thị Thanh (Phong Nhị) v. Republic of Korea over the Phong Nhị and Phong Nhất massacre, appeal judgment, January 2025 (Korean text)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2
+  },
+  {
+    "id": "157941558",
+    "board": "data",
+    "originalTitle": "베트남전 진실위원회 자료집, 부끄러운 역사 당신에게 용서를 빕니다(2000년)",
+    "placeNames": [],
+    "label": {
+      "ko": "베트남전 진실위원회 자료집, 부끄러운 역사 당신에게 용서를 빕니다(2000년)",
+      "vi": "Tập tư liệu năm 2000 của ủy ban tìm hiểu sự thật về chiến tranh Việt Nam, với lời xin tha thứ",
+      "en": "Vietnam War truth committee collection asking forgiveness for a shameful history (2000)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941557",
+    "board": "data",
+    "originalTitle": "베트남전 한국군 민간인학살 관련 베트남 추도시설과 역사유적 목록",
+    "placeNames": [],
+    "label": {
+      "ko": "베트남전 한국군 민간인학살 관련 베트남 추도시설과 역사유적 목록",
+      "vi": "Danh mục công trình tưởng niệm và di tích tại Việt Nam liên quan đến các vụ thảm sát dân thường do quân đội Hàn Quốc gây ra",
+      "en": "Inventory of memorials and historic sites in Vietnam commemorating civilians massacred by South Korean forces"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 4
+  },
+  {
+    "id": "157941556",
+    "board": "data",
+    "originalTitle": "진실화해위원회 하미학살 사건 각하결정 통지서 (2023년 5월 25일)",
+    "placeNames": [
+      "Hà My"
+    ],
+    "label": {
+      "ko": "진실화해위원회 하미학살 사건 각하결정 통지서 (2023년 5월 25일)",
+      "vi": "Thông báo ngày 25/5/2023 của Ủy ban Sự thật và Hòa giải Hàn Quốc về việc bác đơn liên quan đến vụ Hà My",
+      "en": "Korean Truth and Reconciliation Commission notice dismissing the Hà My petition (25 May 2023)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 3
+  },
+  {
+    "id": "157941554",
+    "board": "data",
+    "originalTitle": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 1심 판결문(2023년 2월) 베트남어 번역본",
+    "placeNames": [
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 1심 판결문(2023년 2월) 베트남어 번역본",
+      "vi": "Vụ Nguyễn Thị Thanh (Phong Nhị) kiện Nhà nước Hàn Quốc đòi bồi thường cho vụ thảm sát Phong Nhị – Phong Nhất, bản án sơ thẩm tháng 2/2023 (bản dịch tiếng Việt)",
+      "en": "Nguyễn Thị Thanh (Phong Nhị) v. Republic of Korea over the Phong Nhị and Phong Nhất massacre, first-instance judgment, February 2023 (Vietnamese translation)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 4
+  },
+  {
+    "id": "157941549",
+    "board": "data",
+    "originalTitle": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 1심 판결문(2023년 2월) 영어 번역본",
+    "placeNames": [
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 1심 판결문(2023년 2월) 영어 번역본",
+      "vi": "Vụ Nguyễn Thị Thanh (Phong Nhị) kiện Nhà nước Hàn Quốc đòi bồi thường cho vụ thảm sát Phong Nhị – Phong Nhất, bản án sơ thẩm tháng 2/2023 (bản dịch tiếng Anh)",
+      "en": "Nguyễn Thị Thanh (Phong Nhị) v. Republic of Korea over the Phong Nhị and Phong Nhất massacre, first-instance judgment, February 2023 (English translation)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 3
+  },
+  {
+    "id": "157941548",
+    "board": "data",
+    "originalTitle": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 1심 판결문(2023년 2월) 일본어 번역본",
+    "placeNames": [
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 1심 판결문(2023년 2월) 일본어 번역본",
+      "vi": "Vụ Nguyễn Thị Thanh (Phong Nhị) kiện Nhà nước Hàn Quốc đòi bồi thường cho vụ thảm sát Phong Nhị – Phong Nhất, bản án sơ thẩm tháng 2/2023 (bản dịch tiếng Nhật)",
+      "en": "Nguyễn Thị Thanh (Phong Nhị) v. Republic of Korea over the Phong Nhị and Phong Nhất massacre, first-instance judgment, February 2023 (Japanese translation)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 3
+  },
+  {
+    "id": "157941550",
+    "board": "data",
+    "originalTitle": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 1심 판결문(2023년 2월)",
+    "placeNames": [
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "[판결문] 퐁니·퐁녓 사건 응우옌티탄 국가배상소송 1심 판결문(2023년 2월)",
+      "vi": "Vụ Nguyễn Thị Thanh (Phong Nhị) kiện Nhà nước Hàn Quốc đòi bồi thường cho vụ thảm sát Phong Nhị – Phong Nhất, bản án sơ thẩm tháng 2/2023 (bản tiếng Hàn)",
+      "en": "Nguyễn Thị Thanh (Phong Nhị) v. Republic of Korea over the Phong Nhị and Phong Nhất massacre, first-instance judgment, February 2023 (Korean text)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2
+  },
+  {
+    "id": "157941555",
+    "board": "data",
+    "originalTitle": "베트남전쟁 시기 한국군 민간인 학살 관련 베트남 당위원회 역사서 목록",
+    "placeNames": [],
+    "label": {
+      "ko": "베트남전쟁 시기 한국군 민간인 학살 관련 베트남 당위원회 역사서 목록",
+      "vi": "Danh mục sách lịch sử Đảng bộ ở Việt Nam ghi chép về các vụ thảm sát dân thường do quân đội Hàn Quốc gây ra",
+      "en": "Bibliography of Vietnamese local Party histories documenting massacres of civilians by South Korean forces"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941552",
+    "board": "data",
+    "originalTitle": "베트남 인민군대신문 기사(1966~1972) 목록 (2) - 베트남전쟁 시기 한국군 민간인 학살 관련",
+    "placeNames": [],
+    "label": {
+      "ko": "베트남 인민군대신문 기사(1966~1972) 목록 (2) - 베트남전쟁 시기 한국군 민간인 학살 관련",
+      "vi": "Danh mục bài trên báo Quân đội nhân dân (1966–1972) về các vụ thảm sát dân thường do quân đội Hàn Quốc gây ra, phần 2",
+      "en": "Index of Quân đội nhân dân articles (1966–1972) on massacres of civilians by South Korean forces, part 2"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941553",
+    "board": "data",
+    "originalTitle": "베트남 인민군대신문 기사(1966~1972) 목록 (1) - 베트남전쟁 시기 한국군 민간인 학살 관련",
+    "placeNames": [],
+    "label": {
+      "ko": "베트남 인민군대신문 기사(1966~1972) 목록 (1) - 베트남전쟁 시기 한국군 민간인 학살 관련",
+      "vi": "Danh mục bài trên báo Quân đội nhân dân (1966–1972) về các vụ thảm sát dân thường do quân đội Hàn Quốc gây ra, phần 1",
+      "en": "Index of Quân đội nhân dân articles (1966–1972) on massacres of civilians by South Korean forces, part 1"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941551",
+    "board": "data",
+    "originalTitle": "한겨레21 원자료 소장 목록(1999년~2005년)",
+    "placeNames": [],
+    "label": {
+      "ko": "한겨레21 원자료 소장 목록(1999년~2005년)",
+      "vi": "Danh mục tư liệu gốc do Hankyoreh 21 lưu giữ (1999–2005)",
+      "en": "Inventory of original records held by Hankyoreh 21 (1999–2005)"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941547",
+    "board": "data",
+    "originalTitle": "베트남전 한국군 민간인학살 관련 국내논문목록",
+    "placeNames": [],
+    "label": {
+      "ko": "베트남전 한국군 민간인학살 관련 국내논문목록",
+      "vi": "Danh mục công trình nghiên cứu tại Hàn Quốc về các vụ thảm sát dân thường do quân đội Hàn Quốc gây ra trong chiến tranh Việt Nam",
+      "en": "Bibliography of Korean research on massacres of civilians by South Korean forces in the Vietnam War"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 0
+  },
+  {
+    "id": "157941546",
+    "board": "data",
+    "originalTitle": "베트남전 한국군 민간인학살 관련 언론보도 목록",
+    "placeNames": [],
+    "label": {
+      "ko": "베트남전 한국군 민간인학살 관련 언론보도 목록",
+      "vi": "Danh mục tin bài về các vụ thảm sát dân thường do quân đội Hàn Quốc gây ra trong chiến tranh Việt Nam",
+      "en": "Index of news coverage of massacres of civilians by South Korean forces in the Vietnam War"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 0
+  },
+  {
+    "id": "157941545",
+    "board": "data",
+    "originalTitle": "[판결문] 베트남전 한국군 민간인학살 진상규명 시민평화법정 구두 약식 판결문 (2018년)",
+    "placeNames": [],
+    "label": {
+      "ko": "[판결문] 베트남전 한국군 민간인학살 진상규명 시민평화법정 구두 약식 판결문 (2018년)",
+      "vi": "Phán quyết tóm tắt được tuyên miệng tại Tòa án Hòa bình Nhân dân năm 2018 về các vụ thảm sát dân thường do quân đội Hàn Quốc gây ra",
+      "en": "Summary oral verdict of the 2018 People’s Tribunal on massacres of civilians by South Korean forces in Vietnam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2
+  },
+  {
+    "id": "157941544",
+    "board": "data",
+    "originalTitle": "한국군 민간인 학살 관련 베트남 문헌자료 목록",
+    "placeNames": [],
+    "label": {
+      "ko": "한국군 민간인 학살 관련 베트남 문헌자료 목록",
+      "vi": "Danh mục tài liệu Việt Nam về các vụ thảm sát dân thường do quân đội Hàn Quốc gây ra",
+      "en": "Bibliography of Vietnamese records on massacres of civilians by South Korean forces"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941679",
+    "board": "victims",
+    "originalTitle": "푸옌성 가인다, 붕버우 학살 희생자, 생존자 명단",
+    "placeNames": [
+      "Phú Yên",
+      "Gành Đá",
+      "Vũng Bầu"
+    ],
+    "label": {
+      "ko": "푸옌성 가인다, 붕버우 학살 희생자, 생존자 명단",
+      "vi": "Danh sách người thiệt mạng và người sống sót trong vụ thảm sát · Gành Đá, Vũng Bầu, Phú Yên",
+      "en": "Register of those killed and survivors in the massacre · Gành Đá, Vũng Bầu, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2
+  },
+  {
+    "id": "157941678",
+    "board": "victims",
+    "originalTitle": "빈딘성 낌따이학살 희생자, 생존자 명단",
+    "placeNames": [
+      "Bình Định",
+      "Kim Tài"
+    ],
+    "label": {
+      "ko": "빈딘성 낌따이학살 희생자, 생존자 명단",
+      "vi": "Danh sách người thiệt mạng và người sống sót trong vụ thảm sát · Kim Tài, Bình Định",
+      "en": "Register of those killed and survivors in the massacre · Kim Tài, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2
+  },
+  {
+    "id": "157941675",
+    "board": "victims",
+    "originalTitle": "빈딘성 뇨럼학살 희생자, 생존자 명단",
+    "placeNames": [
+      "Bình Định",
+      "Nho Lâm"
+    ],
+    "label": {
+      "ko": "빈딘성 뇨럼학살 희생자, 생존자 명단",
+      "vi": "Danh sách người thiệt mạng và người sống sót trong vụ thảm sát · Nho Lâm, Bình Định",
+      "en": "Register of those killed and survivors in the massacre · Nho Lâm, Bình Định"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2
+  },
+  {
+    "id": "157941676",
+    "board": "victims",
+    "originalTitle": "꽝응아이성 지엔니엔학살 희생자 명단",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Diên Niên"
+    ],
+    "label": {
+      "ko": "꽝응아이성 지엔니엔학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Diên Niên, Quảng Ngãi",
+      "en": "Register of those killed in the massacre · Diên Niên, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2
+  },
+  {
+    "id": "157941677",
+    "board": "victims",
+    "originalTitle": "꽝응아이성 카인럼학살 희생자 명단",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Khánh Lâm"
+    ],
+    "label": {
+      "ko": "꽝응아이성 카인럼학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Khánh Lâm, Quảng Ngãi",
+      "en": "Register of those killed in the massacre · Khánh Lâm, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941674",
+    "board": "victims",
+    "originalTitle": "꽝응아이성 프억빈학살 희생자 명단",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Phước Bình"
+    ],
+    "label": {
+      "ko": "꽝응아이성 프억빈학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Phước Bình, Quảng Ngãi",
+      "en": "Register of those killed in the massacre · Phước Bình, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2
+  },
+  {
+    "id": "157941673",
+    "board": "victims",
+    "originalTitle": "푸옌성 토럼학살 희생자 명단",
+    "placeNames": [
+      "Phú Yên",
+      "Thọ Lâm"
+    ],
+    "label": {
+      "ko": "푸옌성 토럼학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Thọ Lâm, Phú Yên",
+      "en": "Register of those killed in the massacre · Thọ Lâm, Phú Yên"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941672",
+    "board": "victims",
+    "originalTitle": "꽝응아이성 하떠이학살 희생자 명단",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Hà Tây"
+    ],
+    "label": {
+      "ko": "꽝응아이성 하떠이학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Hà Tây, Quảng Ngãi",
+      "en": "Register of those killed in the massacre · Hà Tây, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 2
+  },
+  {
+    "id": "157941671",
+    "board": "victims",
+    "originalTitle": "꽝응아이성 띤토학살 버짜이 논 희생자 명단",
+    "placeNames": [
+      "Quảng Ngãi",
+      "Tịnh Thọ",
+      "Bờ Trãy"
+    ],
+    "label": {
+      "ko": "꽝응아이성 띤토학살 버짜이 논 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · ruộng Bờ Trãy, Tịnh Thọ, Quảng Ngãi",
+      "en": "Register of those killed in the massacre · the Bờ Trãy rice field, Tịnh Thọ, Quảng Ngãi"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941670",
+    "board": "victims",
+    "originalTitle": "꽝남성 짱쩜학살 희생자 명단",
+    "placeNames": [
+      "Quảng Nam",
+      "Trảng Trầm"
+    ],
+    "label": {
+      "ko": "꽝남성 짱쩜학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Trảng Trầm, Quảng Nam",
+      "en": "Register of those killed in the massacre · Trảng Trầm, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941669",
+    "board": "victims",
+    "originalTitle": "꽝남성 주이선학살 희생자 명단",
+    "placeNames": [
+      "Quảng Nam",
+      "Duy Sơn"
+    ],
+    "label": {
+      "ko": "꽝남성 주이선학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Duy Sơn, Quảng Nam",
+      "en": "Register of those killed in the massacre · Duy Sơn, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941668",
+    "board": "victims",
+    "originalTitle": "꽝남성 투이보학살 희생자, 생존자 명단",
+    "placeNames": [
+      "Quảng Nam",
+      "Thủy Bồ"
+    ],
+    "label": {
+      "ko": "꽝남성 투이보학살 희생자, 생존자 명단",
+      "vi": "Danh sách người thiệt mạng và người sống sót trong vụ thảm sát · Thủy Bồ, Quảng Nam",
+      "en": "Register of those killed and survivors in the massacre · Thủy Bồ, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 3
+  },
+  {
+    "id": "157941667",
+    "board": "victims",
+    "originalTitle": "꽝남성 반꾸엇학살 희생자 명단",
+    "placeNames": [
+      "Quảng Nam",
+      "Văn Quật"
+    ],
+    "label": {
+      "ko": "꽝남성 반꾸엇학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Văn Quật, Quảng Nam",
+      "en": "Register of those killed in the massacre · Văn Quật, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941666",
+    "board": "victims",
+    "originalTitle": "꽝남성 껌안학살 희생자 명단",
+    "placeNames": [
+      "Quảng Nam",
+      "Cẩm An"
+    ],
+    "label": {
+      "ko": "꽝남성 껌안학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Cẩm An, Quảng Nam",
+      "en": "Register of those killed in the massacre · Cẩm An, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941664",
+    "board": "victims",
+    "originalTitle": "꽝남성 하꽝학살 희생자 명단",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà Quảng"
+    ],
+    "label": {
+      "ko": "꽝남성 하꽝학살 희생자 명단",
+      "vi": "Danh sách người thiệt mạng trong vụ thảm sát · Hà Quảng, Quảng Nam",
+      "en": "Register of those killed in the massacre · Hà Quảng, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 1
+  },
+  {
+    "id": "157941665",
+    "board": "victims",
+    "originalTitle": "꽝남성 하미학살 희생자, 생존자 명단",
+    "placeNames": [
+      "Quảng Nam",
+      "Hà My"
+    ],
+    "label": {
+      "ko": "꽝남성 하미학살 희생자, 생존자 명단",
+      "vi": "Danh sách người thiệt mạng và người sống sót trong vụ thảm sát · Hà My, Quảng Nam",
+      "en": "Register of those killed and survivors in the massacre · Hà My, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 3
+  },
+  {
+    "id": "157941663",
+    "board": "victims",
+    "originalTitle": "꽝남성 퐁니·퐁넛학살 희생자 부상자 명단",
+    "placeNames": [
+      "Quảng Nam",
+      "Phong Nhị",
+      "Phong Nhất"
+    ],
+    "label": {
+      "ko": "꽝남성 퐁니·퐁넛학살 희생자 부상자 명단",
+      "vi": "Danh sách người thiệt mạng và người bị thương trong vụ thảm sát · Phong Nhị, Phong Nhất, Quảng Nam",
+      "en": "Register of those killed and injured in the massacre · Phong Nhị, Phong Nhất, Quảng Nam"
+    },
+    "access": "detail",
+    "checkedAt": "2026-12-05",
+    "imageCount": 3
+  }
+]
